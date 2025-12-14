@@ -39,20 +39,17 @@ private:
                 break;
         }
         return locptr;
-    };
+    }
 
     template <typename T>
     void leftRotate(Node<T> *x)
     {
         Node<T> *y;
         y = x->rightChild;
-
         x->rightChild = y->leftChild;
         if (y->leftChild != nullptr)
             y->leftChild->parent = x;
-
         y->parent = x->parent;
-
         if (x->parent == nullptr)
             root = y;
         else if (x == x->parent->leftChild)
@@ -84,31 +81,25 @@ private:
         y->right = x;
         x->parent = y;
     }
+
     void insertFixUp(Node<T>* x) {
         if (newNode == root)
         {
             root->Color = BLACK;
             return;
         }
-
         if (newNode->parent->Color == BLACK)
             return;
-
         while (newNode != root && newNode->parent->Color == RED)
         {
-
             Node* grandParent = parent->parent;
-
             //parent is leftchild
             if (parent == grandParent->leftChild)
             {
                 Node* uncle = grandParent->rightChild;
-
-
                 if (uncle != nullptr && uncle->Color == RED)
                 {
                     //recolor
-
                     parent->Color = BLACK;
                     uncle->Color = BLACK;
                     grandParent->Color = RED;
@@ -123,14 +114,12 @@ private:
                         newNode = parent;
                         leftRotate(newNode);
                     }
-
                     //recolor &rotate
                     parent->Color = BLACK;
                     grandParent->Color = RED;
                     RightRotate(grandParent);
                 }
             }
-
             //parent is rightchild
             else
             {
@@ -161,7 +150,6 @@ private:
                 }
             }
         }
-
         root->Color = BLACK;
     }
 
@@ -248,19 +236,11 @@ private:
             y->parent = x->parent;
     }
 
+    template <typename T>
     Node* minimum(Node<T>* x) {
         Node *r = x;
         while (r->leftChild != null) {
             r = r->leftChild;
-        }
-        return r;
-    }
-
-    template <typename T>
-    Node* maximum(Node<T>* x) {
-        Node* r = x;
-        while (r->rightChild != null) {
-            r = r->rightChild;
         }
         return r;
     }
