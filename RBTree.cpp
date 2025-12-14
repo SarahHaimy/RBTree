@@ -49,7 +49,27 @@ private:
         y->leftChild = x;
         x->parent = y;
     }
-    void RightRotate(Node<T> *x);
+
+    template <typename T>
+    void RightRotate(Node<T> *x) {
+        Node<T>* y = x->left;
+        x->left = y->right;
+        if (y->right != nullptr) {
+            y->right->parent = x;
+        }
+        y->parent = x->parent;
+        if (x->parent == nullptr) {
+            root = y;              
+        }
+        else if (x == x->parent->right) {
+            x->parent->right = y;
+        }
+        else {
+            x->parent->left = y;
+        }
+        y->right = x;
+        x->parent = y;
+    }
     void insertFixUp(Node<T> *x);
     void deleteFixUp(Node<T> *x);
     template <typename T>
@@ -61,10 +81,8 @@ private:
         newNode->rightChild = nullptr;
         newNode->parent = nullptr;
         newNode->Color = RED;
-
         Node *y = nullptr;
         Node *x = root;
-
         while (x != nullptr)
         {
             y = x;
@@ -73,9 +91,7 @@ private:
             else
                 x = x->rightChild;
         }
-
         newNode->parent = y;
-
         if (y == nullptr)
             root = newNode;
         else if (key < y->data)
@@ -85,7 +101,46 @@ private:
 
         insertFixUp(newNode);
     }
-    void deleteNode(Node<T> *x);
+
+    template <typename T>
+    void deleteNode(Node<T> *x) {
+        Node<T>* y = x;                     //node to be deleted 
+        Node<T>* child;                    //node will replace deleted one
+        Color originalColor = y->color;    //Save color to know if fixing is needed
+        if (x->left == nullptr) {          //no left child
+            child = x->right;
+            transplant(x, x->right);
+        }
+        else if (x->right == nullptr) {
+            child = x->left;
+            transplant(x, x->left);
+        }
+        else {
+            y = minimum(x->right);   
+            originalColor = y->color;
+            child = y->right;
+
+            if (y->parent == x) {
+                if (child != nullptr)
+                    child->parent = y;
+            }
+            else {
+                transplant(y, y->right);
+                y->right = x->right;
+                y->right->parent = y;
+            }
+
+            transplant(x, y);
+            y->left = x->left;
+            y->left->parent = y;
+            y->color = x->color;
+        }
+        delete x;
+        if (originalColor == BLACK) {
+            fixDelete(child);
+        }
+    }
+
     void transplant(Node<T> *x, Node<T> *y);
     Node *minimum(Node<T> *x);
 
