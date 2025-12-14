@@ -1,89 +1,67 @@
-// RBTree.cpp
-#include "RBTree.h"
+#include <cell.h>
+#ifndef RBTREE_H
+#define RBTREE_H
 
-// ===== Constructor & Basic Methods =====
-
-RBTree::RBTree()
+enum Color
 {
-    // TODO: initialize root and nodeCout
-}
+    RED,
+    BLACK
+};
 
-int RBTree::size() const
+template <typename T>
+struct Node
 {
-    // TODO: return nodeCout;
-}
+    T data;
+    Node<T> *leftChild;
+    Node<T> *RightChild;
+    Color color;
+    Node<T> *parent;
+};
 
-Node* RBTree::search(const cell& key)
+template <typename T>
+class RBTree
 {
-    // TODO: implement BST search and return Node* or nullptr
-}
+private:
+    Node<T> *root;
+    int nodeCout;
 
-bool RBTree::contains(const cell& key) const
-{
-    // TODO: use search (but search is non-const, so you'll need a workaround or cast)
-}
+    Node<T> *search(const T &key);
 
-void RBTree::insert(const cell& key)
-{
-    // TODO: BST insert + insertFixUp
-}
+    template <typename T>
+    void RBTree<T>::leftRotate(Node<T> *x)
+    {
+        Node<T> *y;
+        y = x->rightChild;
 
-// ===== Rotations =====
+        x->rightChild = y->leftChild;
+        if (y->leftChild != nullptr)
+            y->leftChild->parent = x;
 
-void RBTree::leftRotate(Node* x)
-{
-    Node * y;
-    y=x->RightChild;
-    x->RightChild = y->leftChild;
-    if(y->leftChild != nullptr)
-        y->leftChild->parent=x;
-    y->parent = x->parent;
-    if(x->parent==nullptr)
-        root = y;
-    else if (x==x->parent->leftChild)
-        x->parent->leftChild=y;
-    else
-        x->parent->RightChild=y;
+        y->parent = x->parent;
 
-    y->leftChild = x;
-    x->parent=y;
-}
+        if (x->parent == nullptr)
+            root = y;
+        else if (x == x->parent->leftChild)
+            x->parent->leftChild = y;
+        else
+            x->parent->rightChild = y;
 
-void RBTree::RightRotate(Node* x)
-{
-    // TODO: implement RIGHT rotation
-}
+        y->leftChild = x;
+        x->parent = y;
+    }
+    void RightRotate(Node<T> *x);
+    void insertFixUp(Node<T> *x);
+    void deleteFixUp(Node<T> *x);
+    void deleteNode(Node<T> *x);
+    void transplant(Node<T> *x, Node<T> *y);
+    Node *minimum(Node<T> *x);
 
-// ===== Insert Fixup =====
+public:
+    RBTree();
+    bool contains(const T &key) const;
+    void insert(const T &key);
+    void erase(const T &key);
+    int size() const;
+};
 
-void RBTree::insertFixUp(Node* x)
-{
-    // TODO: insert fixup logic using leftRotate / RightRotate and recoloring
-}
-
-// ===== Deletion & Helpers =====
-
-void RBTree::erase(const cell& key)
-{
-    // TODO: find node with this key and call deleteNode
-}
-
-void RBTree::deleteNode(Node* x)
-{
-    // TODO: BST delete + transplant + deleteFixUp
-}
-
-void RBTree::deleteFixUp(Node* x)
-{
-    // TODO: restore red-black properties after deletion using rotations + recoloring
-}
-
-void RBTree::transplant(Node* x, Node* y)
-{
-    // TODO: replace subtree rooted at x with subtree rooted at y
-}
-
-Node* RBTree::minimum(Node* x)
-{
-    // TODO: return the node with minimum key in subtree rooted at x
-}
+#endif
