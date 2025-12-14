@@ -13,7 +13,7 @@ struct Node
 {
     T data;
     Node<T> *leftChild;
-    Node<T> *RightChild;
+    Node<T> *rightChild;
     Color color;
     Node<T> *parent;
 };
