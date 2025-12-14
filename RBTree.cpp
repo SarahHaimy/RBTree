@@ -23,7 +23,7 @@ class RBTree
 {
 private:
     Node<T> *root;
-    int nodeCout;
+    int nodeCount;
 
     Node<T> *search(const T &key);
 
