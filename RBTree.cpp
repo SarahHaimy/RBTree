@@ -157,7 +157,17 @@ private:
     }
 
     template <typename T>
-    void transplant(Node<T> *x, Node<T> *y);
+    void transplant(Node<T>* x, Node<T>* y) {
+        if (x->parent == nullptr)
+            root = y;
+        else if (x == x->parent->left)
+            x->parent->left = y;
+        else
+            x->parent->right = y;
+        if (y != nullptr)
+            y->parent = x->parent;
+    }
+
     Node* minimum(Node<T>* x) {
         Node *r = x;
         while (r->leftChild != null) {
