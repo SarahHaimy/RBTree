@@ -84,7 +84,86 @@ private:
         y->right = x;
         x->parent = y;
     }
-    void insertFixUp(Node<T> *x);
+    void insertFixUp(Node<T>* x) {
+        if (newNode == root)
+        {
+            root->Color = BLACK;
+            return;
+        }
+
+        if (newNode->parent->Color == BLACK)
+            return;
+
+        while (newNode != root && newNode->parent->Color == RED)
+        {
+
+            Node* grandParent = parent->parent;
+
+            //parent is leftchild
+            if (parent == grandParent->leftChild)
+            {
+                Node* uncle = grandParent->rightChild;
+
+
+                if (uncle != nullptr && uncle->Color == RED)
+                {
+                    //recolor
+
+                    parent->Color = BLACK;
+                    uncle->Color = BLACK;
+                    grandParent->Color = RED;
+
+                    newNode = grandParent;   //move upwards
+                }
+                else // uncle is black or null
+                {
+                    //rotate
+                    if (newNode == parent->rightChild)
+                    {
+                        newNode = parent;
+                        leftRotate(newNode);
+                    }
+
+                    //recolor &rotate
+                    parent->Color = BLACK;
+                    grandParent->Color = RED;
+                    RightRotate(grandParent);
+                }
+            }
+
+            //parent is rightchild
+            else
+            {
+                Node* uncle = grandParent->leftChild;
+
+                if (uncle != nullptr && uncle->Color == RED)
+                {
+                    //recolor
+                    parent->Color = BLACK;
+                    uncle->Color = BLACK;
+                    grandParent->Color = RED;
+
+                    newNode = grandParent;
+                }
+                else //uncle is black or null
+                {
+                    //rotate
+                    if (newNode == parent->leftChild)
+                    {
+                        newNode = parent;
+                        RightRotate(newNode);
+                    }
+
+                    //recolor &rotate
+                    parent->Color = BLACK;
+                    grandParent->Color = RED;
+                    leftRotate(grandParent);
+                }
+            }
+        }
+
+        root->Color = BLACK;
+    }
 
     void deleteFixUp(Node<T> *x);
 
@@ -116,6 +195,7 @@ private:
             y->rightChild = newNode;
 
         insertFixUp(newNode);
+        nodeCount++;
     }
 
     template <typename T>
