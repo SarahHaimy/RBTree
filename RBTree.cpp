@@ -58,7 +58,33 @@ private:
 
 public:
     RBTree();
-    bool contains(const T &key) const;
+    template <typename T>
+    bool RBTree<T> contains(const T& item) const {
+       
+            RBTree<T>::BinNodePointer locptr = myRoot;
+       
+            bool found = false;
+        
+            while (!found && locptr != 0)
+                
+            {
+                
+                    if (item < locptr - ›data)//descend left
+                        locptr = locptr? > left;
+                
+                    else if (locptr? > data < item) // descend right
+                        
+                        locptr = locptr - ›right;
+                    else
+                        // item found
+                        
+                        found = true;
+                
+            }
+        
+            return found;
+
+    };
     void insert(const T &key);
     void erase(const T &key);
     int size() const;
