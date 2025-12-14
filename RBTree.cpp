@@ -25,21 +25,20 @@ private:
     Node<T> *root;
     int nodeCount;
 
-    Node<T> *search(const T &key)
-    {
-        Node *locptr = root;
+    Node<T>* search(const T& key) {
+        Node* locptr = root;
         while (locptr != 0)
         {
-            if (item < locptr->data) // descend left
-                locptr = locptr->left;
+            if (item < locptr -›data)//descend left
+                locptr = locptr -> left;
 
-            else if (locptr->data < item) // descend right
+            else if (locptr -> data < item) // descend right
 
-                locptr = locptr->right;
+                locptr = locptr -›right;
             else
                 break;
         }
-        return locptr;
+        return locptr;
     };
 
     template <typename T>
@@ -66,118 +65,29 @@ private:
     }
 
     template <typename T>
-    void RightRotate(Node<T> *x)
-    {
-        Node<T> *y = x->left;
+    void RightRotate(Node<T> *x) {
+        Node<T>* y = x->left;
         x->left = y->right;
-        if (y->right != nullptr)
-        {
+        if (y->right != nullptr) {
             y->right->parent = x;
         }
         y->parent = x->parent;
-        if (x->parent == nullptr)
-        {
-            root = y;
+        if (x->parent == nullptr) {
+            root = y;              
         }
-        else if (x == x->parent->right)
-        {
+        else if (x == x->parent->right) {
             x->parent->right = y;
         }
-        else
-        {
+        else {
             x->parent->left = y;
         }
         y->right = x;
         x->parent = y;
     }
-    void insertFixUp(Node<T>* x) {
-
-        void RBTree::insertFixUp(Node * newNode)
-        {
-         
-            if (newNode == root)
-            {
-                root->Color = BLACK;
-                return;
-            }
-
-            if (newNode->parent->Color == BLACK)
-                return;
-
-            while (newNode != root && newNode->parent->Color == RED)
-            {
-                
-                Node* grandParent = parent->parent;
-
-                //parent is leftchild
-                if (parent == grandParent->leftChild)
-                {
-                    Node* uncle = grandParent->rightChild;
-
-                   
-                    if (uncle != nullptr && uncle->Color == RED)
-                    {
-                        //recolor
-
-                        parent->Color = BLACK;
-                        uncle->Color = BLACK;
-                        grandParent->Color = RED;
-
-                        newNode = grandParent;   //move upwards
-                    }
-                    else // uncle is black or null
-                    {
-                        //rotate
-                        if (newNode == parent->rightChild)
-                        {
-                            newNode = parent;
-                            leftRotate(newNode);
-                        }
-
-                        //recolor &rotate
-                        parent->Color = BLACK;
-                        grandParent->Color = RED;
-                        RightRotate(grandParent);
-                    }
-                }
-
-               //parent is rightchild
-                else
-                {
-                    Node* uncle = grandParent->leftChild;
-
-                    if (uncle != nullptr && uncle->Color == RED)
-                    {
-                        //recolor
-                        parent->Color = BLACK;
-                        uncle->Color = BLACK;
-                        grandParent->Color = RED;
-
-                        newNode = grandParent;
-                    }
-                    else //uncle is black or null
-                    {
-                        //rotate
-                        if (newNode == parent->leftChild)
-                        {
-                            newNode = parent;
-                            RightRotate(newNode);
-                        }
-
-                       //recolor &rotate
-                        parent->Color = BLACK;
-                        grandParent->Color = RED;
-                        leftRotate(grandParent);
-                    }
-                }
-            }
-
-            root->Color = BLACK;
-        }
-    }
-
+    void insertFixUp(Node<T> *x);
 
     void deleteFixUp(Node<T> *x);
+
     template <typename T>
     void insert(const T &key)
     {
@@ -206,38 +116,30 @@ private:
             y->rightChild = newNode;
 
         insertFixUp(newNode);
-        nodeCount++;
     }
 
     template <typename T>
-    void deleteNode(Node<T> *x)
-    {
-        Node<T> *y = x;                 // node to be deleted
-        Node<T> *child;                 // node will replace deleted one
-        Color originalColor = y->color; // Save color to know if fixing is needed
-        if (x->left == nullptr)
-        { // no left child
+    void deleteNode(Node<T> *x) {
+        Node<T>* y = x;                    
+        Node<T>* child;                    
+        Color originalColor = y->color;    
+        if (x->left == nullptr) {          
             child = x->right;
             transplant(x, x->right);
         }
-        else if (x->right == nullptr)
-        {
+        else if (x->right == nullptr) {
             child = x->left;
             transplant(x, x->left);
         }
-        else
-        {
-            y = minimum(x->right);
+        else {
+            y = minimum(x->right);   
             originalColor = y->color;
             child = y->right;
-
-            if (y->parent == x)
-            {
+            if (y->parent == x) {
                 if (child != nullptr)
                     child->parent = y;
             }
-            else
-            {
+            else {
                 transplant(y, y->right);
                 y->right = x->right;
                 y->right->parent = y;
@@ -249,66 +151,58 @@ private:
             y->color = x->color;
         }
         delete x;
-        if (originalColor == BLACK)
-        {
+        if (originalColor == BLACK) {
             fixDelete(child);
         }
     }
 
+    template <typename T>
     void transplant(Node<T> *x, Node<T> *y);
-    Node *minimum(Node<T> *x)
-    {
+    Node* minimum(Node<T>* x) {
         Node *r = x;
-        while (r->leftChild != null)
-        {
+        while (r->leftChild != null) {
             r = r->leftChild;
         }
         return r;
-    };
-    Node *maximum(Node<T> *x)
-    {
-        Node *r = x;
-        while (r->rightChild != null)
-        {
+    }
+
+    template <typename T>
+    Node* maximum(Node<T>* x) {
+        Node* r = x;
+        while (r->rightChild != null) {
             r = r->rightChild;
         }
         return r;
-    };
+    }
 
 public:
+
     RBTree();
     template <typename T>
-    bool RBTree<T> contains(const T &item) const
-    {
-        Node *locptr = root;
-        while (locptr != 0)
-        {
-            if (item < locptr->data) // descend left
-                locptr = locptr->left;
+    bool RBTree<T> contains(const T& item) const {
+            Node* locptr = root;
+            while (locptr != 0)
+            {
+                if (item < locptr - ›data)//descend left
+                    locptr = locptr -> left;
+                else if (locptr -> data < item) // descend right
+                    locptr = locptr - ›right;
+                else
+                    return true;
+            }
+            return false;
+    }
 
-            else if (locptr->data < item) // descend right
-
-                locptr = locptr->right;
-            else
-                // item found
-
-                return true;
-        }
-        return false;
-    };
-    void insert(const T &key)
-    {
-        insert(const T &key);
-    };
-    void erase(const T &key)
-    {
-        node *b = search(const T7 key);
+    void insert(const T& key) {
+        insert(const T& key);
+    }
+    void erase(const T& key) {
+        node* b=search(const T7 key);
         deleteNode(b);
-    };
-    int size() const
-    {
+    }
+    int size() const {
         return nodeCount;
-    };
+    }
 };
 
 #endif
