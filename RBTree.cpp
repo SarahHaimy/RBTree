@@ -13,7 +13,7 @@ struct Node
 {
     T data;
     Node<T> *leftChild;
-    Node<T> *RightChild;
+    Node<T> *rightChild;
     Color color;
     Node<T> *parent;
 };
@@ -23,12 +23,12 @@ class RBTree
 {
 private:
     Node<T> *root;
-    int nodeCout;
+    int nodeCount;
 
     Node<T> *search(const T &key);
 
     template <typename T>
-    void RBTree<T>::leftRotate(Node<T> *x)
+    void leftRotate(Node<T> *x)
     {
         Node<T> *y;
         y = x->rightChild;
@@ -52,6 +52,39 @@ private:
     void RightRotate(Node<T> *x);
     void insertFixUp(Node<T> *x);
     void deleteFixUp(Node<T> *x);
+    template <typename T>
+    void insert(const T &key)
+    {
+        Node *newNode = new Node;
+        newNode->data = key;
+        newNode->leftChild = nullptr;
+        newNode->rightChild = nullptr;
+        newNode->parent = nullptr;
+        newNode->Color = RED;
+
+        Node *y = nullptr;
+        Node *x = root;
+
+        while (x != nullptr)
+        {
+            y = x;
+            if (key < x->data)
+                x = x->leftChild;
+            else
+                x = x->rightChild;
+        }
+
+        newNode->parent = y;
+
+        if (y == nullptr)
+            root = newNode;
+        else if (key < y->data)
+            y->leftChild = newNode;
+        else
+            y->rightChild = newNode;
+
+        insertFixUp(newNode);
+    }
     void deleteNode(Node<T> *x);
     void transplant(Node<T> *x, Node<T> *y);
     Node *minimum(Node<T> *x);
