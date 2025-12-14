@@ -50,7 +50,6 @@ private:
         x->parent = y;
     }
     void RightRotate(Node<T> *x);
-
     void insertFixUp(Node<T>* x) {
        
         if (newNode == root)
