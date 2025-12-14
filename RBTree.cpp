@@ -198,8 +198,13 @@ public:
             return false;
 
     };
-    void insert(const T &key);
-    void erase(const T &key);
+    void insert(const T& key) {
+        insert(const T& key);
+    };
+    void erase(const T& key) {
+        node* b=search(const T7 key);
+        deleteNode(b);
+    };
     int size() const {
         return nodeCount;
     };
