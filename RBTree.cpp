@@ -28,7 +28,7 @@ private:
     Node<T> *search(const T &key);
 
     template <typename T>
-    void RBTree<T>::leftRotate(Node<T> *x)
+    void leftRotate(Node<T> *x)
     {
         Node<T> *y;
         y = x->rightChild;
