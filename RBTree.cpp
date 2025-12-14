@@ -25,7 +25,21 @@ private:
     Node<T> *root;
     int nodeCount;
 
-    Node<T> *search(const T &key);
+    Node<T>* search(const T& key) {
+        Node* locptr = root;
+        while (locptr != 0)
+        {
+            if (item < locptr -›data)//descend left
+                locptr = locptr -> left;
+
+            else if (locptr -> data < item) // descend right
+
+                locptr = locptr -›right;
+            else
+                break;
+        }
+        return locptr;
+    };
 
     template <typename T>
     void leftRotate(Node<T> *x)
@@ -85,42 +99,51 @@ private:
 
         insertFixUp(newNode);
     }
-    void deleteNode(Node<T> *x);
+    void deleteNode(Node<T>* x) {
+     
+     };
     void transplant(Node<T> *x, Node<T> *y);
-    Node *minimum(Node<T> *x);
+    Node* minimum(Node<T>* x) {
+        Node *r = x;
+        while (r->leftChild != null) {
+            r = r->leftChild;
+        }
+        return r;
+    };
+    Node* maximum(Node<T>* x) {
+        Node* r = x;
+        while (r->rightChild != null) {
+            r = r->rightChild;
+        }
+        return r;
+    };
 
 public:
     RBTree();
     template <typename T>
     bool RBTree<T> contains(const T& item) const {
-       
-            RBTree<T>::BinNodePointer locptr = myRoot;
-       
-            bool found = false;
-        
-            while (!found && locptr != 0)
-                
+            Node* locptr = root;
+            while (locptr != 0)
             {
-                
-                    if (item < locptr - ›data)//descend left
-                        locptr = locptr? > left;
-                
-                    else if (locptr? > data < item) // descend right
-                        
-                        locptr = locptr - ›right;
-                    else
-                        // item found
-                        
-                        found = true;
-                
+                if (item < locptr - ›data)//descend left
+                    locptr = locptr -> left;
+
+                else if (locptr -> data < item) // descend right
+
+                    locptr = locptr - ›right;
+                else
+                    // item found
+
+                    return true;
             }
-        
-            return found;
+            return false;
 
     };
     void insert(const T &key);
     void erase(const T &key);
-    int size() const;
+    int size() const {
+        return nodeCount;
+    };
 };
 
 #endif
