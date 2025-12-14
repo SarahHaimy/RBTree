@@ -52,16 +52,18 @@ private:
     void RightRotate(Node<T> *x);
     void insertFixUp(Node<T> *x);
     void deleteFixUp(Node<T> *x);
-    void insert(const T& key) {
-        Node* newNode = new Node;
+    template <typename T>
+    void insert(const T &key)
+    {
+        Node *newNode = new Node;
         newNode->data = key;
         newNode->leftChild = nullptr;
         newNode->rightChild = nullptr;
         newNode->parent = nullptr;
         newNode->Color = RED;
 
-        Node* y = nullptr;
-        Node* x = root;
+        Node *y = nullptr;
+        Node *x = root;
 
         while (x != nullptr)
         {
@@ -81,9 +83,7 @@ private:
         else
             y->rightChild = newNode;
 
-
         insertFixUp(newNode);
-
     }
     void deleteNode(Node<T> *x);
     void transplant(Node<T> *x, Node<T> *y);
