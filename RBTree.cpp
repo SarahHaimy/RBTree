@@ -25,7 +25,21 @@ private:
     Node<T> *root;
     int nodeCount;
 
-    Node<T> *search(const T &key);
+    Node<T>* search(const T& key) {
+        Node* locptr = root;
+        while (locptr != 0)
+        {
+            if (item < locptr -›data)//descend left
+                locptr = locptr -> left;
+
+            else if (locptr -> data < item) // descend right
+
+                locptr = locptr -›right;
+            else
+                break;
+        }
+        return locptr;
+    };
 
     template <typename T>
     void leftRotate(Node<T> *x)
@@ -101,6 +115,7 @@ private:
 
         insertFixUp(newNode);
     }
+<<<<<<< HEAD
 
     template <typename T>
     void deleteNode(Node<T> *x) {
@@ -141,15 +156,53 @@ private:
         }
     }
 
+=======
+    void deleteNode(Node<T>* x) {
+     
+     };
+>>>>>>> 1d2b6244815adad31cea55cfaa698a454707f76f
     void transplant(Node<T> *x, Node<T> *y);
-    Node *minimum(Node<T> *x);
+    Node* minimum(Node<T>* x) {
+        Node *r = x;
+        while (r->leftChild != null) {
+            r = r->leftChild;
+        }
+        return r;
+    };
+    Node* maximum(Node<T>* x) {
+        Node* r = x;
+        while (r->rightChild != null) {
+            r = r->rightChild;
+        }
+        return r;
+    };
 
 public:
     RBTree();
-    bool contains(const T &key) const;
+    template <typename T>
+    bool RBTree<T> contains(const T& item) const {
+            Node* locptr = root;
+            while (locptr != 0)
+            {
+                if (item < locptr - ›data)//descend left
+                    locptr = locptr -> left;
+
+                else if (locptr -> data < item) // descend right
+
+                    locptr = locptr - ›right;
+                else
+                    // item found
+
+                    return true;
+            }
+            return false;
+
+    };
     void insert(const T &key);
     void erase(const T &key);
-    int size() const;
+    int size() const {
+        return nodeCount;
+    };
 };
 
 #endif
