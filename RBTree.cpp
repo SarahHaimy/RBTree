@@ -50,8 +50,86 @@ private:
         x->parent = y;
     }
     void RightRotate(Node<T> *x);
-    void insertFixUp(Node<T> *x);
+
+    void insertFixUp(Node<T>* x) {
+       
+        if (newNode == root)
+        {
+            root->Color = BLACK;
+            return;
+        }
+
+        if (x->parent->Color == BLACK)
+            return;
+
+        while (newNode != root && newNode->parent->Color == RED) {
+            Node<T>* grandparent = parent->parent;
+            //parent is leftchild
+            if (parent == grandParent->leftChild)
+            {
+                Node* uncle = grandParent->rightChild;
+                if (uncle != nullptr && uncle->Color == RED) {
+                    parent->Color = BLACK;
+                    uncle->Color = BLACK;
+                    grandParent->Color = RED;
+                    newnode = grandParent;
+                }
+
+
+            
+                else 
+                {
+                    if (newNode == parent->rightChild)
+                    {
+                    newNode = parent;
+                    leftRotate(newNode);
+                    }
+                parent->Color = BLACK;
+                grandParent->Color = RED;
+                RightRotate(grandParent);
+
+                }
+            }
+            //parent is rightchild
+            else {
+
+                Node* uncle = grandParent->leftChild;
+                if (uncle != nullptr && uncle->Color == RED) {
+                    parent->Color = BLACK;
+                    uncle->Color = BLACK;
+                    grandParent->Color = RED;
+                    newnode = grandParent;
+                }
+                else 
+                { 
+                    if (newNode == parent->leftChild)
+                    {
+                        newNode = parent;
+                        RightRotate(newNode);
+                    }
+
+           
+                    parent->Color = BLACK;
+                    grandParent->Color = RED;
+                    leftRotate(grandParent);
+
+                }
+
+            }
+        }
+        root->Color = BLACK;
+    }
+
+
     void deleteFixUp(Node<T> *x);
+
+    void deleteNode(Node<T> *x);
+    void transplant(Node<T> *x, Node<T> *y);
+    Node *minimum(Node<T> *x);
+
+public:
+    RBTree();
+    bool contains(const T &key) const;
     void insert(const T& key) {
         Node* newNode = new Node;
         newNode->data = key;
@@ -83,16 +161,9 @@ private:
 
 
         insertFixUp(newNode);
+        nodeCount++;
 
     }
-    void deleteNode(Node<T> *x);
-    void transplant(Node<T> *x, Node<T> *y);
-    Node *minimum(Node<T> *x);
-
-public:
-    RBTree();
-    bool contains(const T &key) const;
-    void insert(const T &key);
     void erase(const T &key);
     int size() const;
 };
