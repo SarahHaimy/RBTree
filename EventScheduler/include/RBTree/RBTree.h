@@ -1,7 +1,3 @@
-#include <cell.h>
-#ifndef RBTREE_H
-#define RBTREE_H
-
 enum Color
 {
     RED,
@@ -25,23 +21,23 @@ private:
     Node<T> *root;
     int nodeCount;
 
-    Node<T>* search(const T& key) {
-        Node* locptr = root;
+    Node<T> *search(const T &key)
+    {
+        Node<T> *locptr = root;
         while (locptr != 0)
         {
-            if (item < locptr -›data)//descend left
-                locptr = locptr -> left;
+            if (key < locptr->data) // descend left
+                locptr = locptr->leftChild;
 
-            else if (locptr -> data < item) // descend right
+            else if (locptr->data < key) // descend right
 
-                locptr = locptr -›right;
+                locptr = locptr->rightChild;
             else
                 break;
         }
-        return locptr;
+        return locptr;
     }
 
-    template <typename T>
     void leftRotate(Node<T> *x)
     {
         Node<T> *y;
@@ -61,28 +57,33 @@ private:
         x->parent = y;
     }
 
-    template <typename T>
-    void RightRotate(Node<T> *x) {
-        Node<T>* y = x->left;
-        x->left = y->right;
-        if (y->right != nullptr) {
-            y->right->parent = x;
+    void rightRotate(Node<T> *x)
+    {
+        Node<T> *y = x->leftChild;
+        x->leftChild = y->rightChild;
+        if (y->rightChild != nullptr)
+        {
+            y->rightChild->parent = x;
         }
         y->parent = x->parent;
-        if (x->parent == nullptr) {
-            root = y;              
+        if (x->parent == nullptr)
+        {
+            root = y;
         }
-        else if (x == x->parent->right) {
-            x->parent->right = y;
+        else if (x == x->parent->rightChild)
+        {
+            x->parent->rightChild = y;
         }
-        else {
-            x->parent->left = y;
+        else
+        {
+            x->parent->leftChild = y;
         }
-        y->right = x;
+        y->rightChild = x;
         x->parent = y;
     }
 
-    void insertFixUp(Node<T>* x) {
+    void insertFixUp(Node<T> *newNode)
+    {
         if (newNode == root)
         {
             root->Color = BLACK;
@@ -92,58 +93,58 @@ private:
             return;
         while (newNode != root && newNode->parent->Color == RED)
         {
-            Node* grandParent = parent->parent;
-            //parent is leftchild
+            Node<T> *grandParent = newNode->parent->parent;
+            // parent is leftchild
             if (parent == grandParent->leftChild)
             {
-                Node* uncle = grandParent->rightChild;
+                Node<T> *uncle = grandParent->rightChild;
                 if (uncle != nullptr && uncle->Color == RED)
                 {
-                    //recolor
+                    // recolor
                     parent->Color = BLACK;
                     uncle->Color = BLACK;
                     grandParent->Color = RED;
 
-                    newNode = grandParent;   //move upwards
+                    newNode = grandParent; // move upwards
                 }
                 else // uncle is black or null
                 {
-                    //rotate
+                    // rotate
                     if (newNode == parent->rightChild)
                     {
                         newNode = parent;
                         leftRotate(newNode);
                     }
-                    //recolor &rotate
+                    // recolor &rotate
                     parent->Color = BLACK;
                     grandParent->Color = RED;
-                    RightRotate(grandParent);
+                    rightRotate(grandParent);
                 }
             }
-            //parent is rightchild
+            // parent is rightchild
             else
             {
-                Node* uncle = grandParent->leftChild;
+                Node<T> *uncle = grandParent->leftChild;
 
                 if (uncle != nullptr && uncle->Color == RED)
                 {
-                    //recolor
+                    // recolor
                     parent->Color = BLACK;
                     uncle->Color = BLACK;
                     grandParent->Color = RED;
 
                     newNode = grandParent;
                 }
-                else //uncle is black or null
+                else // uncle is black or null
                 {
-                    //rotate
+                    // rotate
                     if (newNode == parent->leftChild)
                     {
                         newNode = parent;
-                        RightRotate(newNode);
+                        rightRotate(newNode);
                     }
 
-                    //recolor &rotate
+                    // recolor &rotate
                     parent->Color = BLACK;
                     grandParent->Color = RED;
                     leftRotate(grandParent);
@@ -155,17 +156,16 @@ private:
 
     void deleteFixUp(Node<T> *x);
 
-    template <typename T>
-    void insert(const T &key)
+    void insertNode(const T &key)
     {
-        Node *newNode = new Node;
+        Node<T> *newNode = new Node<T>;
         newNode->data = key;
         newNode->leftChild = nullptr;
         newNode->rightChild = nullptr;
         newNode->parent = nullptr;
         newNode->Color = RED;
-        Node *y = nullptr;
-        Node *x = root;
+        Node<T> *y = nullptr;
+        Node<T> *x = root;
         while (x != nullptr)
         {
             y = x;
@@ -186,93 +186,107 @@ private:
         nodeCount++;
     }
 
-    template <typename T>
-    void deleteNode(Node<T> *x) {
-        Node<T>* y = x;                    
-        Node<T>* child;                    
-        Color originalColor = y->color;    
-        if (x->left == nullptr) {          
-            child = x->right;
-            transplant(x, x->right);
+    void deleteNode(Node<T> *x)
+    {
+        Node<T> *y = x;
+        Node<T> *child;
+        Color originalColor = y->color;
+        if (x->leftChild == nullptr)
+        {
+            child = x->rightChild;
+            transplant(x, x->rightChild);
         }
-        else if (x->right == nullptr) {
-            child = x->left;
-            transplant(x, x->left);
+        else if (x->rightChild == nullptr)
+        {
+            child = x->leftChild;
+            transplant(x, x->leftChild);
         }
-        else {
-            y = minimum(x->right);   
+        else
+        {
+            y = findMinimum(x->rightChild);
             originalColor = y->color;
-            child = y->right;
-            if (y->parent == x) {
+            child = y->rightChild;
+            if (y->parent == x)
+            {
                 if (child != nullptr)
                     child->parent = y;
             }
-            else {
-                transplant(y, y->right);
-                y->right = x->right;
-                y->right->parent = y;
+            else
+            {
+                transplant(y, y->rightChild);
+                y->rightChild = x->rightChild;
+                y->rightChild->parent = y;
             }
 
             transplant(x, y);
-            y->left = x->left;
-            y->left->parent = y;
+            y->leftChild = x->leftChild;
+            y->leftChild->parent = y;
             y->color = x->color;
         }
         delete x;
-        if (originalColor == BLACK) {
+        if (originalColor == BLACK)
+        {
             fixDelete(child);
         }
     }
 
-    template <typename T>
-    void transplant(Node<T>* x, Node<T>* y) {
+    void transplant(Node<T> *x, Node<T> *y)
+    {
         if (x->parent == nullptr)
             root = y;
-        else if (x == x->parent->left)
-            x->parent->left = y;
+        else if (x == x->parent->leftChild)
+            x->parent->leftChild = y;
         else
-            x->parent->right = y;
+            x->parent->rightChild = y;
         if (y != nullptr)
             y->parent = x->parent;
     }
 
-    template <typename T>
-    Node* minimum(Node<T>* x) {
-        Node *r = x;
-        while (r->leftChild != null) {
+    Node<T> *findMinimum() const
+    {
+        Node<T> *r = root;
+        while (r->leftChild != nullptr)
+        {
             r = r->leftChild;
         }
         return r;
     }
 
 public:
-
     RBTree();
-    template <typename T>
-    bool RBTree<T> contains(const T& item) const {
-            Node* locptr = root;
-            while (locptr != 0)
-            {
-                if (item < locptr - ›data)//descend left
-                    locptr = locptr -> left;
-                else if (locptr -> data < item) // descend right
-                    locptr = locptr - ›right;
-                else
-                    return true;
-            }
-            return false;
+    bool contains(const T &key) const
+    {
+        Node<T> *locptr = root;
+        while (locptr != 0)
+        {
+            if (key < locptr->data) // descend left
+                locptr = locptr->leftChild;
+            else if (locptr->data < key) // descend right
+                locptr = locptr->rightChild;
+            else
+                return true;
+        }
+        return false;
     }
 
-    void insert(const T& key) {
-        insert(const T& key);
+    void insert(const T &key)
+    {
+        insertNode(key);
     }
-    void erase(const T& key) {
-        node* b=search(const T7 key);
+
+    void erase(const T &key)
+    {
+        Node<T> *b = search(const T &key);
         deleteNode(b);
     }
-    int size() const {
+
+    int size() const
+    {
         return nodeCount;
     }
-};
 
-#endif
+    Node<T> *minimum() const
+    {
+        return findMinimum();
+    }
+};
