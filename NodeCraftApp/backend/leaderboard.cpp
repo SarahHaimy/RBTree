@@ -98,7 +98,7 @@ void Leaderboard::saveLeaderboard()
     }
 
     QTextStream out(&file);
-    QVector<Player> players = leaderboardTree.inOrderTraversal();
+    QVector<player> players = leaderboardTree.inOrderTraversal();
 
     for (const Player& p : players) {
         out << p.name << "," << p.score << "\n";

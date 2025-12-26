@@ -50,6 +50,10 @@ qt_add_qml_module(NodeCraftApp
         SOURCES backend/Backend.h
 SOURCES ui/gamechoice.h ui/gamechoice.cpp
 RESOURCES ui/gamechoice.ui
+SOURCES ui/gameplay.h ui/gameplay.cpp
+RESOURCES ui/gameplay.ui
+SOURCES ui/startpage.h ui/startpage.cpp
+RESOURCES ui/startpage.ui
 )
 
 # Link Qt libraries

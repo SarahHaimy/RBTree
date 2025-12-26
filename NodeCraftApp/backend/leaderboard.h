@@ -2,6 +2,7 @@
 #define MAINWINDOW_H
 #include <QMainWindow>
 #include <QVector>
+#include <QtWidgets/qmainwindow.h>
 #include "RBTree.h"
 #include "Player.h"
 
@@ -22,8 +23,8 @@ public:
 
 
 private:
-    Ui::MainWindow *ui;
-    RBTree<Player> leaderboard;
+    QMainWindow *ui;
+    RBTree<player> leaderboard;
     QString currentPlayerName;
     QString currentDifficulty;
     void addPlayerToLeaderboard(const QString& playerName, const QString& difficulty);
