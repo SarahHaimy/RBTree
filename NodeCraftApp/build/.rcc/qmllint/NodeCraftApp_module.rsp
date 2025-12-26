@@ -1,0 +1,10 @@
+-I
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build
+-I
+C:/Qt/6.10.1/mingw_64/qml
+--resource
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc
+--resource
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc
+--module
+NodeCraftApp

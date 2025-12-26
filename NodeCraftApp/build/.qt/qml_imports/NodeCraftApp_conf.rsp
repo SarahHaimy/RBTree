@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp
+-cmake-output
+-output-file
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/qml_imports/NodeCraftApp_conf.cmake
+-importPath
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp
+-importPath
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build
+-importPath
+C:/Qt/6.10.1/mingw_64/qml
+-qrcFiles
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc
+C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc

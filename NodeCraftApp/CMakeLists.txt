@@ -12,13 +12,14 @@ set(CMAKE_AUTOUIC ON)
 qt_add_executable(NodeCraftApp
     main.cpp
     backend/Backend.cpp
-    backend/mainwindow.cpp
+    ui/mainwindow.ui
     backend/mainwindow.h
     core/include/corruptionapplier.h
     core/include/puzzlebank.h
     core/include/PuzzleTypes.h
     core/include/RBTree.h
     core/include/treebuilder.h
+    backend/mainwindow.cpp
     core/src/engine.cpp
     core/src/corruptionapplier.cpp
     core/src/puzzlebank.cpp
@@ -27,6 +28,7 @@ qt_add_executable(NodeCraftApp
 
 # Include directories
 target_include_directories(NodeCraftApp PRIVATE
+    backend
     core/include
     core/src
 )
@@ -42,7 +44,6 @@ qt_add_qml_module(NodeCraftApp
         qml/NodeCraftContent/App.qml
         qml/NodeCraftContent/firstPage.qml
         qml/NodeCraftContent/gameChoice.qml
-        qml/NodeCraftContent/mainwindow.ui
         SOURCES backend/Backend.h
 )
 
