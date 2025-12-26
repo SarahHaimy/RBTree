@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/NodeCraftApp">
+    <file alias="qmldir">C:/Projects/NodeCraftApp/build/NodeCraftApp/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,49 @@
+cmake_minimum_required(VERSION 3.30.5)
+project(NodeCraftApp LANGUAGES CXX)
+
+# Find Qt6
+find_package(Qt6 REQUIRED COMPONENTS Quick QuickControls2 Qml)
+
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTORCC ON)
+set(CMAKE_AUTOUIC ON)
+
+# Add executable
+qt_add_executable(NodeCraftApp
+    main.cpp
+    backend/Backend.cpp
+    core/include/corruptionapplier.h
+    core/include/puzzlebank.h
+    core/include/PuzzleTypes.h
+    core/include/RBTree.h
+    core/include/treebuilder.h
+    core/src/engine.cpp
+    core/src/corruptionapplier.cpp
+    core/src/puzzlebank.cpp
+    core/src/treebuilder.cpp
+)
+
+# Include directories
+target_include_directories(NodeCraftApp PRIVATE
+    core/include
+    core/src
+)
+
+# Add QML module
+qt_add_qml_module(NodeCraftApp
+    URI NodeCraftApp
+    QML_FILES
+        qml/Main.qml
+        qml/NodeCraft/Constants.qml
+        qml/NodeCraft/EventListModel.qml
+        qml/NodeCraft/EventListSimulator.qml
+        qml/NodeCraftContent/App.qml
+        qml/NodeCraftContent/firstPage.qml
+        qml/NodeCraftContent/gameChoice.qml
+        SOURCES backend/Backend.h
+)
+
+# Link Qt libraries
+target_link_libraries(NodeCraftApp
+    PRIVATE Qt6::Quick Qt6::QuickControls2 Qt6::Qml
+)

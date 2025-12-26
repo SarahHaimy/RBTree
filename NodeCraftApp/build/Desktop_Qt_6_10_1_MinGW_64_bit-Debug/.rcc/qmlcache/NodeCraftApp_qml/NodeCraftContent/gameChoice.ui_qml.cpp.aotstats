@@ -1,0 +1,127 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 12,
+                            "durationMicroseconds": 948,
+                            "functionName": "width",
+                            "line": 15,
+                            "message": "Cannot access value for name Constants"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 622,
+                            "functionName": "height",
+                            "line": 16,
+                            "message": "Cannot access value for name Constants"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 12,
+                            "durationMicroseconds": 485,
+                            "functionName": "color",
+                            "line": 18,
+                            "message": "Cannot access value for name Constants"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 509,
+                            "functionName": "horizontalCenter",
+                            "line": 49,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 147,
+                            "functionName": "target",
+                            "line": 34,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 206,
+                            "functionName": "from",
+                            "line": 37,
+                            "message": "Cannot access value for name Constants"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 120,
+                            "functionName": "target",
+                            "line": 42,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 214,
+                            "functionName": "to",
+                            "line": 44,
+                            "message": "Cannot access value for name Constants"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 221,
+                            "functionName": "horizontalCenter",
+                            "line": 63,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 137,
+                            "functionName": "target",
+                            "line": 70,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 220,
+                            "functionName": "from",
+                            "line": 73,
+                            "message": "Cannot access value for name Constants"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 137,
+                            "functionName": "target",
+                            "line": 78,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 230,
+                            "functionName": "to",
+                            "line": 80,
+                            "message": "Cannot access value for name Constants"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 134,
+                            "functionName": "target",
+                            "line": 91,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "C:/Projects/NodeCraftApp/qml/NodeCraftContent/gameChoice.ui.qml"
+                }
+            ],
+            "moduleId": "NodeCraftApp(NodeCraftApp)"
+        }
+    ]
+}

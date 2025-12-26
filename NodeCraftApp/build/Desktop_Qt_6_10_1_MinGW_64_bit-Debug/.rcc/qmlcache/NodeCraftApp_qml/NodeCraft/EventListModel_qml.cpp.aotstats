@@ -1,0 +1,15 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                    ],
+                    "filePath": "C:/Projects/NodeCraftApp/qml/NodeCraft/EventListModel.qml"
+                }
+            ],
+            "moduleId": "NodeCraftApp(NodeCraftApp)"
+        }
+    ]
+}

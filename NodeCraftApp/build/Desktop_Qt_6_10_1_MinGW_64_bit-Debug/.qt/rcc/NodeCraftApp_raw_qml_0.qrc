@@ -1,0 +1,12 @@
+<RCC>
+  <qresource prefix="/NodeCraftApp/">
+    <file alias="qml/Main.qml">C:/Projects/NodeCraftApp/qml/Main.qml</file>
+    <file alias="qml/NodeCraft/Constants.qml">C:/Projects/NodeCraftApp/qml/NodeCraft/Constants.qml</file>
+    <file alias="qml/NodeCraft/EventListModel.qml">C:/Projects/NodeCraftApp/qml/NodeCraft/EventListModel.qml</file>
+    <file alias="qml/NodeCraft/EventListSimulator.qml">C:/Projects/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml</file>
+    <file alias="qml/NodeCraftContent/App.qml">C:/Projects/NodeCraftApp/qml/NodeCraftContent/App.qml</file>
+    <file alias="qml/NodeCraftContent/firstPage.qml">C:/Projects/NodeCraftApp/qml/NodeCraftContent/firstPage.qml</file>
+    <file alias="qml/NodeCraftContent/gameChoice.qml">C:/Projects/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,204 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "NodeCraftApp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp-Debug-ca194bbe87ce10942ada.json",
+					"name" : "NodeCraftApp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_autogen-Debug-2985f992c90e074329bc.json",
+					"name" : "NodeCraftApp_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_autogen_timestamp_deps-Debug-4c66686f8992562c6ac0.json",
+					"name" : "NodeCraftApp_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_copy_qml-Debug-0edb7aa7a64c11e6623c.json",
+					"name" : "NodeCraftApp_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_copy_res-Debug-844371160073e0241631.json",
+					"name" : "NodeCraftApp_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_qmlimportscan-Debug-b4a948d578ec166bc4d9.json",
+					"name" : "NodeCraftApp_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_qmllint-Debug-f9fb27a9015c9ae8707d.json",
+					"name" : "NodeCraftApp_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_qmllint_json-Debug-5424e1a2bac5fa118171.json",
+					"name" : "NodeCraftApp_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_qmllint_module-Debug-c49bfb6cf60f5e26e990.json",
+					"name" : "NodeCraftApp_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NodeCraftApp_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NodeCraftApp_qmltyperegistration-Debug-040ea2264ce7131f8bb7.json",
+					"name" : "NodeCraftApp_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-6262c994fed0611ab4ea.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-6e2d4648192315be8df1.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-ad2c2fd123b173e7fda3.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-66737461d90e07e1e802.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-3925c0ba806f39a88432.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-ca29768f0684f0332258.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_NodeCraftApp_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_NodeCraftApp_aotstats_target-Debug-f3b75527ed97b0e3d94f.json",
+					"name" : "module_NodeCraftApp_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Projects/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "C:/Projects/NodeCraftApp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

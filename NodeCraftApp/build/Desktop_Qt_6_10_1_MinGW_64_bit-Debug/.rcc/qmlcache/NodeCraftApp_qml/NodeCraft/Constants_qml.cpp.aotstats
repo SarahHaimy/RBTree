@@ -1,0 +1,31 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 255,
+                            "functionName": "font",
+                            "line": 10,
+                            "message": "Cannot load property font from QtObject::application with type QQmlApplication."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 94,
+                            "functionName": "largeFont",
+                            "line": 14,
+                            "message": "Cannot load property font from QtObject::application with type QQmlApplication."
+                        }
+                    ],
+                    "filePath": "C:/Projects/NodeCraftApp/qml/NodeCraft/Constants.qml"
+                }
+            ],
+            "moduleId": "NodeCraftApp(NodeCraftApp)"
+        }
+    ]
+}
