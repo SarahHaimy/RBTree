@@ -44,7 +44,7 @@ Leaderboard::~Leaderboard()
     delete ui;
 }
 
-void Leaderboard::addPlayerToLeaderboard(const Player& player)
+void Leaderboard::addPlayerToLeaderboard(const player& player)
 {
     p.addScore(difficulty);
     leaderboardTree.insertNode(player); 
@@ -100,7 +100,7 @@ void Leaderboard::saveLeaderboard()
     QTextStream out(&file);
     QVector<player> players = leaderboardTree.inOrderTraversal();
 
-    for (const Player& p : players) {
+    for (const player& p : players) {
         out << p.name << "," << p.score << "\n";
     }
 
