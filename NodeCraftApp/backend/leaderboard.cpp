@@ -1,14 +1,14 @@
-#include "mainwindow.h"
-#include "./ui_mainwindow.h"
+#include "Leaderboard.h"
+#include "./ui_Leaderboard.h"
 #include <algorithm>
 #include <QFile>
 #include <QTextStream>
 #include <QMessageBox>
 #include "RBTree.h"
 
-MainWindow::MainWindow(QWidget *parent)
+Leaderboard::Leaderboard(QWidget* parent)
     : QMainWindow(parent)
-    , ui(new Ui::MainWindow)
+    , ui(new Ui::Leaderboard)
 {
     ui->setupUi(this);
     ui->tableWidget->setColumnCount(2);
@@ -16,64 +16,72 @@ MainWindow::MainWindow(QWidget *parent)
     ui->tableWidget->horizontalHeader()->setStretchLastSection(true);
     ui->tableWidget->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
     ui->tableWidget->setRowCount(0);
-    // Make table headers white with bold font
+
+    
     ui->tableWidget->horizontalHeader()->setStyleSheet(
         "QHeaderView::section {"
-        "background-color: #660000;"  // dark red background for header
-        "color: white;"               // white text
+        "background-color: #660000;"  
+        "color: white;"               
         "font-weight: bold;"
         "font-size: 14pt;"
         "border: 1px solid #330000;"
         "}"
-        );
+    );
+
     ui->tableWidget->setStyleSheet(
         "QTableWidget {"
         "background-color: rgba(70,20,20,230);"
         "color: white;"
         "gridline-color: #330000;"
         "}"
-        );
+    );
+
     loadLeaderboard();
 }
-MainWindow::~MainWindow()
+
+Leaderboard::~Leaderboard()
 {
     delete ui;
 }
 
-void MainWindow::addPlayerToLeaderboard(const Player& p1)
+void Leaderboard::addPlayerToLeaderboard(const Player& player)
 {
-
-    leaderboard.insert(p1);
-
+    p.addScore(difficulty);
+    leaderboardTree.insertNode(player); 
     updateLeaderboardDisplay();
     saveLeaderboard();
 }
 
-void MainWindow::updateLeaderboardDisplay()
+void Leaderboard::updateLeaderboardDisplay()
 {
-    ui->tableWidget->setRowCount(leaderboard.size());
-    for (int i = 0; i < leaderboard.size(); ++i) {
-        ui->tableWidget->setItem(i, 0, new QTableWidgetItem(leaderboard[i].name));
-        ui->tableWidget->setItem(i, 1, new QTableWidgetItem(QString::number(leaderboard[i].score)));
+    QVector<Player> players = leaderboardTree.inOrderTraversal(); 
+    std::reverse(players.begin(), players.end()); 
+
+    ui->tableWidget->setRowCount(players.size());
+
+    for (int i = 0; i < players.size(); ++i) {
+        ui->tableWidget->setItem(i, 0,
+            new QTableWidgetItem(players[i].name));
+        ui->tableWidget->setItem(i, 1,
+            new QTableWidgetItem(QString::number(players[i].score)));
     }
 }
 
-void MainWindow::loadLeaderboard()
+void Leaderboard::loadLeaderboard()
 {
     QFile file("leaderboard.txt");
     if (!file.open(QIODevice::ReadOnly | QIODevice::Text))
-        return; // no file yet
+        return; 
 
     QTextStream in(&file);
-    leaderboard.clear();
+    leaderboardTree.clearTree();  
 
     while (!in.atEnd()) {
         QString line = in.readLine();
         QStringList parts = line.split(",");
+
         if (parts.size() == 2) {
-            QString name = parts[0];
-            int score = parts[1].toInt();
-            leaderboard.append(Player(name, score));
+            leaderboardTree.insertNode(Player(parts[0], parts[1].toInt()));
         }
     }
 
@@ -81,7 +89,7 @@ void MainWindow::loadLeaderboard()
     updateLeaderboardDisplay();
 }
 
-void MainWindow::saveLeaderboard()
+void Leaderboard::saveLeaderboard()
 {
     QFile file("leaderboard.txt");
     if (!file.open(QIODevice::WriteOnly | QIODevice::Text)) {
@@ -90,9 +98,12 @@ void MainWindow::saveLeaderboard()
     }
 
     QTextStream out(&file);
-    for (const Player &p : leaderboard) {
+    QVector<Player> players = leaderboardTree.inOrderTraversal();
+
+    for (const Player& p : players) {
         out << p.name << "," << p.score << "\n";
     }
 
     file.close();
 }
+
