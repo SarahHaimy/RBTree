@@ -12,6 +12,8 @@ set(CMAKE_AUTOUIC ON)
 qt_add_executable(NodeCraftApp
     main.cpp
     backend/Backend.cpp
+    backend/mainwindow.cpp
+    backend/mainwindow.h
     core/include/corruptionapplier.h
     core/include/puzzlebank.h
     core/include/PuzzleTypes.h
@@ -40,6 +42,7 @@ qt_add_qml_module(NodeCraftApp
         qml/NodeCraftContent/App.qml
         qml/NodeCraftContent/firstPage.qml
         qml/NodeCraftContent/gameChoice.qml
+        qml/NodeCraftContent/mainwindow.ui
         SOURCES backend/Backend.h
 )
 
