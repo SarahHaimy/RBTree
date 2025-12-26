@@ -17,10 +17,13 @@ qt_add_executable(NodeCraftApp
     core/include/corruptionapplier.h
     core/include/puzzlebank.h
     core/include/PuzzleTypes.h
+    core/include/GameSession.h
+    core/include/player.h
     core/include/RBTree.h
     core/include/treebuilder.h
     backend/mainwindow.cpp
     core/src/engine.cpp
+    core/src/gamesession.cpp
     core/src/corruptionapplier.cpp
     core/src/puzzlebank.cpp
     core/src/treebuilder.cpp

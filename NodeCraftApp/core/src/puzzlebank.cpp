@@ -1,5 +1,6 @@
 #include "puzzlebank.h"
-#include <QRandomGenerator>
+#include <iostream>
+//#include <QRandomGenerator>
 using namespace std;
 
 static const int E1_KEYS[] = {10, 5, 20, 3, 7, 15, 25};

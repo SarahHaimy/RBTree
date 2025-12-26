@@ -10,7 +10,7 @@ struct Node
     T data;
     Node<T>* leftChild;
     Node<T>* rightChild;
-    Color color;              // ✅ unified name
+    Color color;              
     Node<T>* parent;
 };
 
@@ -313,7 +313,9 @@ public:
 
     bool RBTreeValidator()
     {
-        if(root->color==RED) return false;
+        if(root==nil) return;
+
+        if(root->color==Red) return false;
 
         if(!(checkRedRed(root))) return false;
 
@@ -325,6 +327,33 @@ public:
 
 
     }
+
+bool rotateLeftAtKey(int key)
+{
+    Node <int> * x = search(key);
+    if(x==nil) return false;
+    if(x->rightChild==nil)return false;
+    else leftRotate(x);
+    return true;
+
+}
+bool rotateRightAtKey(int key)
+{
+    Node <int> * x = searc(key);
+    if(x==nil) return false;
+    if(x->leftChild=nil)return false;
+    else rightRotate(x);
+    return true;
+}
+bool recolorKey(int key, Color c)
+{
+    Node<T>* x = search(key);
+    if (x == nil) return false; 
+    x->color = c;
+    return true;
+}
+;
+
 };
 
 template <typename T>

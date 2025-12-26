@@ -1,5 +1,6 @@
 #pragma once
-#include <QString>
+#include <string>
+using namespace std;
 
 
 // -----------------------------
@@ -46,7 +47,7 @@ struct Corruption
 // -----------------------------
 struct PuzzleDef
 {
-    QString id;
+    string id;
     Difficulty difficulty = Difficulty::Easy;
 
     const int* keys = nullptr;
@@ -57,7 +58,7 @@ struct PuzzleDef
 };
 
 // Optional helper (useful for debug/UI)
-inline QString difficultyToString(Difficulty d)
+inline string difficultyToString(Difficulty d)
 {
     switch (d)
     {
