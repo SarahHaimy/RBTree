@@ -12,8 +12,8 @@ set(CMAKE_AUTOUIC ON)
 qt_add_executable(NodeCraftApp
     main.cpp
     backend/Backend.cpp
-    ui/mainwindow.ui
-    backend/mainwindow.h
+    ui/leaderboard.ui
+    backend/leaderboard.h
     core/include/corruptionapplier.h
     core/include/puzzlebank.h
     core/include/PuzzleTypes.h
@@ -21,7 +21,7 @@ qt_add_executable(NodeCraftApp
     core/include/player.h
     core/include/RBTree.h
     core/include/treebuilder.h
-    backend/mainwindow.cpp
+    backend/leaderboard.cpp
     core/src/engine.cpp
     core/src/gamesession.cpp
     core/src/corruptionapplier.cpp
