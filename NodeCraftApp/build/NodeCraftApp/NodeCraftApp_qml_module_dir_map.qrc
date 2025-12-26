@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file alias="/NodeCraftApp">C:/Projects/NodeCraftApp/build/NodeCraftApp</file>
-
-  </qresource>
-</RCC>
