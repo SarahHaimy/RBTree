@@ -54,6 +54,8 @@ SOURCES ui/gameplay.h ui/gameplay.cpp
 RESOURCES ui/gameplay.ui
 SOURCES ui/startpage.h ui/startpage.cpp
 RESOURCES ui/startpage.ui
+SOURCES ui/validationsuccess.h ui/validationsuccess.cpp
+RESOURCES ui/validationsuccess.ui
 )
 
 # Link Qt libraries
