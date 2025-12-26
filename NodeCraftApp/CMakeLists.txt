@@ -48,6 +48,8 @@ qt_add_qml_module(NodeCraftApp
         qml/NodeCraftContent/firstPage.qml
         qml/NodeCraftContent/gameChoice.qml
         SOURCES backend/Backend.h
+SOURCES ui/gamechoice.h ui/gamechoice.cpp
+RESOURCES ui/gamechoice.ui
 )
 
 # Link Qt libraries
