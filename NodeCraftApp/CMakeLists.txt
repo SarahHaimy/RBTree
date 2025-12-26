@@ -12,7 +12,7 @@ set(CMAKE_AUTOUIC ON)
 qt_add_executable(NodeCraftApp
     main.cpp
     backend/Backend.cpp
-    ui/leaderboard.ui
+    ui/mainwindow.ui
     backend/leaderboard.h
     core/include/corruptionapplier.h
     core/include/puzzlebank.h
