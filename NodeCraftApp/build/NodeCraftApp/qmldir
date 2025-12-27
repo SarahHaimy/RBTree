@@ -1,10 +1,10 @@
 module NodeCraftApp
 typeinfo NodeCraftApp.qmltypes
 prefer :/NodeCraftApp/
-Main 1.0 qml/Main.qml
-Constants 1.0 qml/NodeCraft/Constants.qml
-EventListModel 1.0 qml/NodeCraft/EventListModel.qml
-EventListSimulator 1.0 qml/NodeCraft/EventListSimulator.qml
-App 1.0 qml/NodeCraftContent/App.qml
+Main 254.0 qml/Main.qml
+Constants 254.0 qml/NodeCraft/Constants.qml
+EventListModel 254.0 qml/NodeCraft/EventListModel.qml
+EventListSimulator 254.0 qml/NodeCraft/EventListSimulator.qml
+App 254.0 qml/NodeCraftContent/App.qml
 depends QtQuick
 

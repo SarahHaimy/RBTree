@@ -2,13 +2,11 @@ cmake_minimum_required(VERSION 3.30.5)
 project(NodeCraftApp LANGUAGES CXX)
 
 # Find Qt6
-find_package(Qt6 REQUIRED COMPONENTS Widgets Quick QuickControls2 Qml)
-
+find_package(Qt6 REQUIRED COMPONENTS Quick QuickControls2 Qml)
 
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
-
 
 # Add executable
 qt_add_executable(NodeCraftApp
@@ -41,7 +39,6 @@ target_include_directories(NodeCraftApp PRIVATE
 # Add QML module
 qt_add_qml_module(NodeCraftApp
     URI NodeCraftApp
-    VERSION 1.0
     QML_FILES
         qml/Main.qml
         qml/NodeCraft/Constants.qml
@@ -50,42 +47,12 @@ qt_add_qml_module(NodeCraftApp
         qml/NodeCraftContent/App.qml
         qml/NodeCraftContent/firstPage.qml
         qml/NodeCraftContent/gameChoice.qml
-    SOURCES
-        homepage.cpp
-        backend/Backend.cpp
-
+        SOURCES backend/Backend.h
+SOURCES ui/gamechoice.h ui/gamechoice.cpp
+RESOURCES ui/gamechoice.ui
 )
-
-
 
 # Link Qt libraries
 target_link_libraries(NodeCraftApp
-    PRIVATE Qt6::Widgets Qt6::Quick Qt6::QuickControls2 Qt6::Qml
-)
-target_include_directories(NodeCraftApp PRIVATE
-    backend
-    core/include
-    core/src
-)
-
-
-set(UI_FILES
-    homepage.ui
-)
-
-add_executable(MyApp
-    main.cpp
-    homepage.cpp
-    ${UI_HEADERS}
-)
-qt_add_resources(NodeCraftApp "resources.qrc"
-    PREFIX "/"
-    FILES
-        qml/Main.qml
-        qml/NodeCraft/Constants.qml
-        qml/NodeCraft/EventListModel.qml
-        qml/NodeCraft/EventListSimulator.qml
-        qml/NodeCraftContent/App.qml
-        qml/NodeCraftContent/firstPage.qml
-        qml/NodeCraftContent/gameChoice.qml
+    PRIVATE Qt6::Quick Qt6::QuickControls2 Qt6::Qml
 )

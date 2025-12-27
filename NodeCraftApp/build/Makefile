@@ -56,10 +56,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -86,9 +86,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -259,19 +259,6 @@ NodeCraftApp_copy_res/fast:
 .PHONY : NodeCraftApp_copy_res/fast
 
 #=============================================================================
-# Target rules for targets named MyApp
-
-# Build rule for target.
-MyApp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 MyApp
-.PHONY : MyApp
-
-# fast build rule for target.
-MyApp/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/build
-.PHONY : MyApp/fast
-
-#=============================================================================
 # Target rules for targets named generate_qmlls_build_ini_file
 
 # Build rule for target.
@@ -349,56 +336,6 @@ NodeCraftApp_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp_autogen.dir\build.make CMakeFiles/NodeCraftApp_autogen.dir/build
 .PHONY : NodeCraftApp_autogen/fast
 
-#=============================================================================
-# Target rules for targets named MyApp_autogen_timestamp_deps
-
-# Build rule for target.
-MyApp_autogen_timestamp_deps: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 MyApp_autogen_timestamp_deps
-.PHONY : MyApp_autogen_timestamp_deps
-
-# fast build rule for target.
-MyApp_autogen_timestamp_deps/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp_autogen_timestamp_deps.dir\build.make CMakeFiles/MyApp_autogen_timestamp_deps.dir/build
-.PHONY : MyApp_autogen_timestamp_deps/fast
-
-#=============================================================================
-# Target rules for targets named MyApp_autogen
-
-# Build rule for target.
-MyApp_autogen: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 MyApp_autogen
-.PHONY : MyApp_autogen
-
-# fast build rule for target.
-MyApp_autogen/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp_autogen.dir\build.make CMakeFiles/MyApp_autogen.dir/build
-.PHONY : MyApp_autogen/fast
-
-MyApp_autogen/mocs_compilation.obj: MyApp_autogen/mocs_compilation.cpp.obj
-.PHONY : MyApp_autogen/mocs_compilation.obj
-
-# target to build an object file
-MyApp_autogen/mocs_compilation.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/MyApp_autogen/mocs_compilation.cpp.obj
-.PHONY : MyApp_autogen/mocs_compilation.cpp.obj
-
-MyApp_autogen/mocs_compilation.i: MyApp_autogen/mocs_compilation.cpp.i
-.PHONY : MyApp_autogen/mocs_compilation.i
-
-# target to preprocess a source file
-MyApp_autogen/mocs_compilation.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/MyApp_autogen/mocs_compilation.cpp.i
-.PHONY : MyApp_autogen/mocs_compilation.cpp.i
-
-MyApp_autogen/mocs_compilation.s: MyApp_autogen/mocs_compilation.cpp.s
-.PHONY : MyApp_autogen/mocs_compilation.s
-
-# target to generate assembly for a file
-MyApp_autogen/mocs_compilation.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/MyApp_autogen/mocs_compilation.cpp.s
-.PHONY : MyApp_autogen/mocs_compilation.cpp.s
-
 NodeCraftApp_autogen/mocs_compilation.obj: NodeCraftApp_autogen/mocs_compilation.cpp.obj
 .PHONY : NodeCraftApp_autogen/mocs_compilation.obj
 
@@ -447,29 +384,29 @@ backend/Backend.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.s
 .PHONY : backend/Backend.cpp.s
 
-backend/leaderboard.obj: backend/leaderboard.cpp.obj
-.PHONY : backend/leaderboard.obj
+backend/mainwindow.obj: backend/mainwindow.cpp.obj
+.PHONY : backend/mainwindow.obj
 
 # target to build an object file
-backend/leaderboard.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj
-.PHONY : backend/leaderboard.cpp.obj
+backend/mainwindow.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj
+.PHONY : backend/mainwindow.cpp.obj
 
-backend/leaderboard.i: backend/leaderboard.cpp.i
-.PHONY : backend/leaderboard.i
+backend/mainwindow.i: backend/mainwindow.cpp.i
+.PHONY : backend/mainwindow.i
 
 # target to preprocess a source file
-backend/leaderboard.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.i
-.PHONY : backend/leaderboard.cpp.i
+backend/mainwindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.i
+.PHONY : backend/mainwindow.cpp.i
 
-backend/leaderboard.s: backend/leaderboard.cpp.s
-.PHONY : backend/leaderboard.s
+backend/mainwindow.s: backend/mainwindow.cpp.s
+.PHONY : backend/mainwindow.s
 
 # target to generate assembly for a file
-backend/leaderboard.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.s
-.PHONY : backend/leaderboard.cpp.s
+backend/mainwindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.s
+.PHONY : backend/mainwindow.cpp.s
 
 build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.obj: build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj
 .PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.obj
@@ -495,30 +432,6 @@ build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.s
 .PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.s
 
-build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.obj: build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj
-.PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.obj
-
-# target to build an object file
-build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj
-.PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj
-
-build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.i: build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.i
-.PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.i
-
-# target to preprocess a source file
-build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.i
-.PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.i
-
-build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.s: build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.s
-.PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.s
-
-# target to generate assembly for a file
-build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.s
-.PHONY : build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.s
-
 build/.qt/rcc/qrc_qmake_NodeCraftApp.obj: build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj
 .PHONY : build/.qt/rcc/qrc_qmake_NodeCraftApp.obj
 
@@ -542,30 +455,6 @@ build/.qt/rcc/qrc_qmake_NodeCraftApp.s: build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp
 build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.s
 .PHONY : build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.s
-
-build/.qt/rcc/qrc_resources_qrc.obj: build/.qt/rcc/qrc_resources_qrc.cpp.obj
-.PHONY : build/.qt/rcc/qrc_resources_qrc.obj
-
-# target to build an object file
-build/.qt/rcc/qrc_resources_qrc.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj
-.PHONY : build/.qt/rcc/qrc_resources_qrc.cpp.obj
-
-build/.qt/rcc/qrc_resources_qrc.i: build/.qt/rcc/qrc_resources_qrc.cpp.i
-.PHONY : build/.qt/rcc/qrc_resources_qrc.i
-
-# target to preprocess a source file
-build/.qt/rcc/qrc_resources_qrc.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.i
-.PHONY : build/.qt/rcc/qrc_resources_qrc.cpp.i
-
-build/.qt/rcc/qrc_resources_qrc.s: build/.qt/rcc/qrc_resources_qrc.cpp.s
-.PHONY : build/.qt/rcc/qrc_resources_qrc.s
-
-# target to generate assembly for a file
-build/.qt/rcc/qrc_resources_qrc.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.s
-.PHONY : build/.qt/rcc/qrc_resources_qrc.cpp.s
 
 build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.obj: build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj
 .PHONY : build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.obj
@@ -807,30 +696,6 @@ core/src/engine.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.s
 .PHONY : core/src/engine.cpp.s
 
-core/src/gamesession.obj: core/src/gamesession.cpp.obj
-.PHONY : core/src/gamesession.obj
-
-# target to build an object file
-core/src/gamesession.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj
-.PHONY : core/src/gamesession.cpp.obj
-
-core/src/gamesession.i: core/src/gamesession.cpp.i
-.PHONY : core/src/gamesession.i
-
-# target to preprocess a source file
-core/src/gamesession.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.i
-.PHONY : core/src/gamesession.cpp.i
-
-core/src/gamesession.s: core/src/gamesession.cpp.s
-.PHONY : core/src/gamesession.s
-
-# target to generate assembly for a file
-core/src/gamesession.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.s
-.PHONY : core/src/gamesession.cpp.s
-
 core/src/puzzlebank.obj: core/src/puzzlebank.cpp.obj
 .PHONY : core/src/puzzlebank.obj
 
@@ -879,40 +744,12 @@ core/src/treebuilder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.s
 .PHONY : core/src/treebuilder.cpp.s
 
-homepage.obj: homepage.cpp.obj
-.PHONY : homepage.obj
-
-# target to build an object file
-homepage.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/homepage.cpp.obj
-.PHONY : homepage.cpp.obj
-
-homepage.i: homepage.cpp.i
-.PHONY : homepage.i
-
-# target to preprocess a source file
-homepage.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/homepage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/homepage.cpp.i
-.PHONY : homepage.cpp.i
-
-homepage.s: homepage.cpp.s
-.PHONY : homepage.s
-
-# target to generate assembly for a file
-homepage.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/homepage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/homepage.cpp.s
-.PHONY : homepage.cpp.s
-
 main.obj: main.cpp.obj
 .PHONY : main.obj
 
 # target to build an object file
 main.cpp.obj:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/main.cpp.obj
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/main.cpp.obj
 .PHONY : main.cpp.obj
 
 main.i: main.cpp.i
@@ -921,7 +758,6 @@ main.i: main.cpp.i
 # target to preprocess a source file
 main.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/main.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -930,7 +766,6 @@ main.s: main.cpp.s
 # target to generate assembly for a file
 main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\NodeCraftApp.dir\build.make CMakeFiles/NodeCraftApp.dir/main.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyApp.dir\build.make CMakeFiles/MyApp.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 nodecraftapp_qmltyperegistrations.obj: nodecraftapp_qmltyperegistrations.cpp.obj
@@ -965,8 +800,6 @@ help:
 	@echo ... depend
 	@echo ... edit_cache
 	@echo ... rebuild_cache
-	@echo ... MyApp_autogen
-	@echo ... MyApp_autogen_timestamp_deps
 	@echo ... NodeCraftApp_autogen
 	@echo ... NodeCraftApp_autogen_timestamp_deps
 	@echo ... NodeCraftApp_copy_qml
@@ -983,32 +816,22 @@ help:
 	@echo ... all_qmltyperegistrations
 	@echo ... generate_qmlls_build_ini_file
 	@echo ... module_NodeCraftApp_aotstats_target
-	@echo ... MyApp
 	@echo ... NodeCraftApp
-	@echo ... MyApp_autogen/mocs_compilation.obj
-	@echo ... MyApp_autogen/mocs_compilation.i
-	@echo ... MyApp_autogen/mocs_compilation.s
 	@echo ... NodeCraftApp_autogen/mocs_compilation.obj
 	@echo ... NodeCraftApp_autogen/mocs_compilation.i
 	@echo ... NodeCraftApp_autogen/mocs_compilation.s
 	@echo ... backend/Backend.obj
 	@echo ... backend/Backend.i
 	@echo ... backend/Backend.s
-	@echo ... backend/leaderboard.obj
-	@echo ... backend/leaderboard.i
-	@echo ... backend/leaderboard.s
+	@echo ... backend/mainwindow.obj
+	@echo ... backend/mainwindow.i
+	@echo ... backend/mainwindow.s
 	@echo ... build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.obj
 	@echo ... build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.i
 	@echo ... build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.s
-	@echo ... build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.obj
-	@echo ... build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.i
-	@echo ... build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.s
 	@echo ... build/.qt/rcc/qrc_qmake_NodeCraftApp.obj
 	@echo ... build/.qt/rcc/qrc_qmake_NodeCraftApp.i
 	@echo ... build/.qt/rcc/qrc_qmake_NodeCraftApp.s
-	@echo ... build/.qt/rcc/qrc_resources_qrc.obj
-	@echo ... build/.qt/rcc/qrc_resources_qrc.i
-	@echo ... build/.qt/rcc/qrc_resources_qrc.s
 	@echo ... build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.obj
 	@echo ... build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.i
 	@echo ... build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.s
@@ -1039,18 +862,12 @@ help:
 	@echo ... core/src/engine.obj
 	@echo ... core/src/engine.i
 	@echo ... core/src/engine.s
-	@echo ... core/src/gamesession.obj
-	@echo ... core/src/gamesession.i
-	@echo ... core/src/gamesession.s
 	@echo ... core/src/puzzlebank.obj
 	@echo ... core/src/puzzlebank.i
 	@echo ... core/src/puzzlebank.s
 	@echo ... core/src/treebuilder.obj
 	@echo ... core/src/treebuilder.i
 	@echo ... core/src/treebuilder.s
-	@echo ... homepage.obj
-	@echo ... homepage.i
-	@echo ... homepage.s
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s

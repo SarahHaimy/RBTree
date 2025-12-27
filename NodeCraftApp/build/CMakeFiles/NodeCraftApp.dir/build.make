@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/NodeCraftApp.dir/depend.make
@@ -68,365 +68,452 @@ include CMakeFiles/NodeCraftApp.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/NodeCraftApp.dir/flags.make
 
+meta_types/qt6nodecraftapp_metatypes.json.gen: C:/Qt/6.10.1/mingw_64/bin/moc.exe
+meta_types/qt6nodecraftapp_metatypes.json.gen: meta_types/NodeCraftApp_json_file_list.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running moc --collect-json for target NodeCraftApp"
+	C:\Qt\6.10.1\mingw_64\bin\moc.exe -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json.gen --collect-json @C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E copy_if_different C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json.gen C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json
+
+nodecraftapp_qmltyperegistrations.cpp: qmltypes/NodeCraftApp_foreign_types.txt
+nodecraftapp_qmltyperegistrations.cpp: meta_types/qt6nodecraftapp_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/bin/qmltyperegistrar.exe
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6core_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6qml_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6network_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6quick_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6gui_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6opengl_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6quickcontrols2_metatypes.json
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic QML type registration for target NodeCraftApp"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/NodeCraftApp.qmltypes --import-name=NodeCraftApp --major-version=254 --minor-version=254 @C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/qmltypes/NodeCraftApp_foreign_types.txt -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/nodecraftapp_qmltyperegistrations.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/qmltypes
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/qmltypes/NodeCraftApp.qmltypes
+
+NodeCraftApp/NodeCraftApp.qmltypes: nodecraftapp_qmltyperegistrations.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate NodeCraftApp\NodeCraftApp.qmltypes
+
+.qt/rcc/qrc_qmake_NodeCraftApp.cpp: NodeCraftApp/qmldir
+.qt/rcc/qrc_qmake_NodeCraftApp.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.qt/rcc/qrc_qmake_NodeCraftApp.cpp: C:/Qt/6.10.1/mingw_64/bin/rcc.exe
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Running rcc for resource qmake_NodeCraftApp"
+	C:\Qt\6.10.1\mingw_64\bin\rcc.exe --output C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp --name qmake_NodeCraftApp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --no-zstd
+
+.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp: .rcc/qmlcache/NodeCraftApp_qml_loader_file_list.rsp
+.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Generating .rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --resource-name qmlcache_NodeCraftApp -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp @C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml_loader_file_list.rsp
+
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: NodeCraftApp/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Generating .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/Main.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
+
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.aotstats
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: NodeCraftApp/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/Constants.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.aotstats
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: NodeCraftApp/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/EventListModel.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.aotstats
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: NodeCraftApp/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/EventListSimulator.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.aotstats
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: NodeCraftApp/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/App.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.aotstats
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: NodeCraftApp/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/firstPage.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.aotstats
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: NodeCraftApp/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/gameChoice.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.aotstats
+
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
+.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp: C:/Qt/6.10.1/mingw_64/bin/rcc.exe
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Running rcc for resource NodeCraftApp_raw_qml_0"
+	C:\Qt\6.10.1\mingw_64\bin\rcc.exe --output C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp --name NodeCraftApp_raw_qml_0 C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --no-zstd
+
+meta_types/NodeCraftApp_json_file_list.txt: C:/Qt/6.10.1/mingw_64/bin/cmake_automoc_parser.exe
+meta_types/NodeCraftApp_json_file_list.txt: NodeCraftApp_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Running AUTOMOC file extraction for target NodeCraftApp"
+	C:\Qt\6.10.1\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/ParseCache.txt --cmake-autogen-info-file C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/AutogenInfo.json --output-file-path C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt --timestamp-file-path C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt.timestamp --cmake-autogen-include-dir-path C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp_autogen/include
+
+meta_types/qt6nodecraftapp_metatypes.json: meta_types/qt6nodecraftapp_metatypes.json.gen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Generating meta_types/qt6nodecraftapp_metatypes.json"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E true
+
 CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj: NodeCraftApp_autogen/mocs_compilation.cpp
 CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\NodeCraftApp_autogen\mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\NodeCraftApp_autogen\mocs_compilation.cpp
 
 CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\NodeCraftApp_autogen\mocs_compilation.cpp > CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\NodeCraftApp_autogen\mocs_compilation.cpp > CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\NodeCraftApp_autogen\mocs_compilation.cpp -o CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\NodeCraftApp_autogen\mocs_compilation.cpp -o CMakeFiles\NodeCraftApp.dir\NodeCraftApp_autogen\mocs_compilation.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/main.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/main.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/main.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/main.cpp
+CMakeFiles/NodeCraftApp.dir/main.cpp.obj: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/main.cpp
 CMakeFiles/NodeCraftApp.dir/main.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/NodeCraftApp.dir/main.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/main.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\main.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\main.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/NodeCraftApp.dir/main.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/main.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\main.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\main.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\main.cpp
 
 CMakeFiles/NodeCraftApp.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/main.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\main.cpp > CMakeFiles\NodeCraftApp.dir\main.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\main.cpp > CMakeFiles\NodeCraftApp.dir\main.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/main.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\main.cpp -o CMakeFiles\NodeCraftApp.dir\main.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\main.cpp -o CMakeFiles\NodeCraftApp.dir\main.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/backend/Backend.cpp
+CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/backend/Backend.cpp
 CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\backend\Backend.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\backend\Backend.cpp
 
 CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\backend\Backend.cpp > CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\backend\Backend.cpp > CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\backend\Backend.cpp -o CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\backend\Backend.cpp -o CMakeFiles\NodeCraftApp.dir\backend\Backend.cpp.s
 
-CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
-CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/backend/leaderboard.cpp
-CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\backend\leaderboard.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\backend\leaderboard.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\backend\leaderboard.cpp
+CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
+CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
+CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/backend/mainwindow.cpp
+CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\backend\mainwindow.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\backend\mainwindow.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\backend\mainwindow.cpp
 
-CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\backend\leaderboard.cpp > CMakeFiles\NodeCraftApp.dir\backend\leaderboard.cpp.i
+CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.i"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\backend\mainwindow.cpp > CMakeFiles\NodeCraftApp.dir\backend\mainwindow.cpp.i
 
-CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\backend\leaderboard.cpp -o CMakeFiles\NodeCraftApp.dir\backend\leaderboard.cpp.s
+CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.s"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\backend\mainwindow.cpp -o CMakeFiles\NodeCraftApp.dir\backend\mainwindow.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src/engine.cpp
+CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/core/src/engine.cpp
 CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\engine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\engine.cpp
 
 CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\engine.cpp > CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\engine.cpp > CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\engine.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.s
-
-CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
-CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src/gamesession.cpp
-CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\gamesession.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\gamesession.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\gamesession.cpp
-
-CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\gamesession.cpp > CMakeFiles\NodeCraftApp.dir\core\src\gamesession.cpp.i
-
-CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\gamesession.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\gamesession.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\engine.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\engine.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src/corruptionapplier.cpp
+CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/core/src/corruptionapplier.cpp
 CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\corruptionapplier.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\corruptionapplier.cpp
 
 CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\corruptionapplier.cpp > CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\corruptionapplier.cpp > CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\corruptionapplier.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\corruptionapplier.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\corruptionapplier.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src/puzzlebank.cpp
+CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/core/src/puzzlebank.cpp
 CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\puzzlebank.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\puzzlebank.cpp
 
 CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\puzzlebank.cpp > CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\puzzlebank.cpp > CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\puzzlebank.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\puzzlebank.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\puzzlebank.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src/treebuilder.cpp
+CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/core/src/treebuilder.cpp
 CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\treebuilder.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\treebuilder.cpp
 
 CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\treebuilder.cpp > CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\treebuilder.cpp > CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\core\src\treebuilder.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\core\src\treebuilder.cpp -o CMakeFiles\NodeCraftApp.dir\core\src\treebuilder.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj: nodecraftapp_qmltyperegistrations.cpp
 CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -MD -MT CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\nodecraftapp_qmltyperegistrations.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -MD -MT CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\nodecraftapp_qmltyperegistrations.cpp
 
 CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\nodecraftapp_qmltyperegistrations.cpp > CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\nodecraftapp_qmltyperegistrations.cpp > CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\nodecraftapp_qmltyperegistrations.cpp -o CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\nodecraftapp_qmltyperegistrations.cpp -o CMakeFiles\NodeCraftApp.dir\nodecraftapp_qmltyperegistrations.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj: .qt/rcc/qrc_qmake_NodeCraftApp.cpp
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp > CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp > CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.s
-
-CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
-CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/homepage.cpp
-CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\homepage.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\homepage.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\homepage.cpp
-
-CMakeFiles/NodeCraftApp.dir/homepage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/homepage.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\homepage.cpp > CMakeFiles\NodeCraftApp.dir\homepage.cpp.i
-
-CMakeFiles/NodeCraftApp.dir/homepage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/homepage.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\homepage.cpp -o CMakeFiles\NodeCraftApp.dir\homepage.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_qmake_NodeCraftApp.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj: .rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qmlcache_loader.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj: .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp > CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp -o CMakeFiles\NodeCraftApp.dir\build\.rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.s
 
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj: .qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.obj -c C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp
 
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp > CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp > CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.i
 
 CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.s
-
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj: .qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_res_0.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_res_0.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_res_0.cpp
-
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_res_0.cpp > CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_res_0.cpp.i
-
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_res_0.cpp -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_res_0.cpp.s
-
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj: CMakeFiles/NodeCraftApp.dir/flags.make
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj: CMakeFiles/NodeCraftApp.dir/includes_CXX.rsp
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj: .qt/rcc/qrc_resources_qrc.cpp
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj: CMakeFiles/NodeCraftApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj -MF CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_resources_qrc.cpp.obj.d -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_resources_qrc.cpp.obj -c C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_resources_qrc.cpp
-
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_resources_qrc.cpp > CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_resources_qrc.cpp.i
-
-CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\rcc\qrc_resources_qrc.cpp -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_resources_qrc.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp -o CMakeFiles\NodeCraftApp.dir\build\.qt\rcc\qrc_NodeCraftApp_raw_qml_0.cpp.s
 
 # Object files for target NodeCraftApp
 NodeCraftApp_OBJECTS = \
 "CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/main.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj" \
-"CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj" \
+"CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj" \
-"CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj" \
-"CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj" \
@@ -435,9 +522,7 @@ NodeCraftApp_OBJECTS = \
 "CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj" \
 "CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj" \
-"CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj" \
-"CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj" \
-"CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj"
+"CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj"
 
 # External object files for target NodeCraftApp
 NodeCraftApp_EXTERNAL_OBJECTS =
@@ -445,15 +530,13 @@ NodeCraftApp_EXTERNAL_OBJECTS =
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/NodeCraftApp_autogen/mocs_compilation.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/main.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/backend/Backend.cpp.obj
-NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/backend/leaderboard.cpp.obj
+NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/backend/mainwindow.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/core/src/engine.cpp.obj
-NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/core/src/gamesession.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/core/src/corruptionapplier.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/core/src/puzzlebank.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/core/src/treebuilder.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/nodecraftapp_qmltyperegistrations.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_qmake_NodeCraftApp.cpp.obj
-NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/homepage.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.obj
@@ -463,10 +546,7 @@ NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_q
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp.obj
-NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp.obj
-NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build/.qt/rcc/qrc_resources_qrc.cpp.obj
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/build.make
-NodeCraftApp.exe: C:/Qt/6.10.1/mingw_64/lib/libQt6Widgets.a
 NodeCraftApp.exe: C:/Qt/6.10.1/mingw_64/lib/libQt6QuickControls2.a
 NodeCraftApp.exe: C:/Qt/6.10.1/mingw_64/lib/libQt6Quick.a
 NodeCraftApp.exe: C:/Qt/6.10.1/mingw_64/lib/libQt6OpenGL.a
@@ -477,7 +557,7 @@ NodeCraftApp.exe: C:/Qt/6.10.1/mingw_64/lib/libQt6Core.a
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/linkLibs.rsp
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/objects1.rsp
 NodeCraftApp.exe: CMakeFiles/NodeCraftApp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Linking CXX executable NodeCraftApp.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Linking CXX executable NodeCraftApp.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\NodeCraftApp.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -488,7 +568,28 @@ CMakeFiles/NodeCraftApp.dir/clean:
 	$(CMAKE_COMMAND) -P CMakeFiles\NodeCraftApp.dir\cmake_clean.cmake
 .PHONY : CMakeFiles/NodeCraftApp.dir/clean
 
-CMakeFiles/NodeCraftApp.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp.dir\DependInfo.cmake "--color=$(COLOR)"
+CMakeFiles/NodeCraftApp.dir/depend: .qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .qt/rcc/qrc_qmake_NodeCraftApp.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.aotstats
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.aotstats
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.aotstats
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.aotstats
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.aotstats
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.aotstats
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.aotstats
+CMakeFiles/NodeCraftApp.dir/depend: .rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp
+CMakeFiles/NodeCraftApp.dir/depend: NodeCraftApp/NodeCraftApp.qmltypes
+CMakeFiles/NodeCraftApp.dir/depend: meta_types/NodeCraftApp_json_file_list.txt
+CMakeFiles/NodeCraftApp.dir/depend: meta_types/qt6nodecraftapp_metatypes.json
+CMakeFiles/NodeCraftApp.dir/depend: meta_types/qt6nodecraftapp_metatypes.json.gen
+CMakeFiles/NodeCraftApp.dir/depend: nodecraftapp_qmltyperegistrations.cpp
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/NodeCraftApp.dir/depend
 

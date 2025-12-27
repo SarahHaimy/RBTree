@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
 
 # Utility rule file for generate_qmlls_build_ini_file.
 
@@ -68,12 +68,12 @@ include CMakeFiles/generate_qmlls_build_ini_file.dir/progress.make
 CMakeFiles/generate_qmlls_build_ini_file: .qt/.qmlls.build.ini
 
 .qt/.qmlls.build.ini:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Populating .qmlls.ini file at C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo [General] > C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo_append docDir= >> C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
-	C:\Qt\6.10.1\mingw_64\bin\qtpaths.exe --query QT_INSTALL_DOCS >> C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo "[C:<SLASH>Users<SLASH>20101<SLASH>Documents<SLASH>GitHub<SLASH>RBTree<SLASH>NodeCraftApp]" >> C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo importPaths=\"C:/Qt/6.10.1/mingw_64/qml\" >> C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Populating .qmlls.ini file at C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo [General] > C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo_append docDir= >> C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
+	C:\Qt\6.10.1\mingw_64\bin\qtpaths.exe --query QT_INSTALL_DOCS >> C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo "[C:<SLASH>Users<SLASH>Mohab<SLASH>Desktop<SLASH>SWProject<SLASH>TBS<SLASH>RBTree<SLASH>NodeCraftApp]" >> C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E echo importPaths=\"C:/Qt/6.10.1/mingw_64/qml\" >> C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/.qmlls.build.ini
 
 generate_qmlls_build_ini_file: .qt/.qmlls.build.ini
 generate_qmlls_build_ini_file: CMakeFiles/generate_qmlls_build_ini_file
@@ -89,6 +89,6 @@ CMakeFiles/generate_qmlls_build_ini_file.dir/clean:
 .PHONY : CMakeFiles/generate_qmlls_build_ini_file.dir/clean
 
 CMakeFiles/generate_qmlls_build_ini_file.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\generate_qmlls_build_ini_file.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\generate_qmlls_build_ini_file.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/generate_qmlls_build_ini_file.dir/depend
 

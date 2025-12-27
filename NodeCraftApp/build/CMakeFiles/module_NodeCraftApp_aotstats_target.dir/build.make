@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
 
 # Utility rule file for module_NodeCraftApp_aotstats_target.
 
@@ -75,110 +75,96 @@ CMakeFiles/module_NodeCraftApp_aotstats_target: .rcc/qmlcache/module_NodeCraftAp
 .rcc/qmlcache/module_NodeCraftApp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.aotstats
 .rcc/qmlcache/module_NodeCraftApp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.aotstats
 .rcc/qmlcache/module_NodeCraftApp.aotstats: .rcc/qmlcache/module_NodeCraftApp.aotstatslist
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_NodeCraftApp.aotstats"
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlaotstats.exe aggregate C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/module_NodeCraftApp.aotstatslist C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/module_NodeCraftApp.aotstats
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_NodeCraftApp.aotstats"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlaotstats.exe aggregate C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/module_NodeCraftApp.aotstatslist C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/module_NodeCraftApp.aotstats
 
 .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/Main.qml
+.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
 .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
 .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: .qt/rcc/NodeCraftApp_raw_res_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: .qt/rcc/resources_qrc.qrc
 .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
 .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp: NodeCraftApp/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/Main.qml -I C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/Main.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/Main.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
 
 .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\Main_qml.cpp.aotstats
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: .qt/rcc/NodeCraftApp_raw_res_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: .qt/rcc/resources_qrc.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp: NodeCraftApp/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/Constants.qml -I C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/Constants.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraft\Constants_qml.cpp.aotstats
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: .qt/rcc/NodeCraftApp_raw_res_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: .qt/rcc/resources_qrc.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp: NodeCraftApp/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/EventListModel.qml -I C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/EventListModel.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListModel_qml.cpp.aotstats
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: .qt/rcc/NodeCraftApp_raw_res_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: .qt/rcc/resources_qrc.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp: NodeCraftApp/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/EventListSimulator.qml -I C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraft/EventListSimulator.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraft\EventListSimulator_qml.cpp.aotstats
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: .qt/rcc/NodeCraftApp_raw_res_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: .qt/rcc/resources_qrc.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp: NodeCraftApp/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/App.qml -I C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/App.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\App_qml.cpp.aotstats
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: .qt/rcc/NodeCraftApp_raw_res_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: .qt/rcc/resources_qrc.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp: NodeCraftApp/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/firstPage.qml -I C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/firstPage.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\firstPage_qml.cpp.aotstats
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: .qt/rcc/qmake_NodeCraftApp.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: .qt/rcc/NodeCraftApp_raw_res_0.qrc
-.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: .qt/rcc/resources_qrc.qrc
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: NodeCraftApp/NodeCraftApp.qmltypes
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp: NodeCraftApp/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/gameChoice.qml -I C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc --resource C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp, .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /NodeCraftApp/qml/NodeCraftContent/gameChoice.qml -I C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build -I C:/Qt/6.10.1/mingw_64/qml -i C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/qmldir --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc --resource C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc --dump-aot-stats --module-id=NodeCraftApp(NodeCraftApp) -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
 
 .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp.aotstats: .rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\NodeCraftApp_qml\NodeCraftContent\gameChoice_qml.cpp.aotstats
@@ -211,6 +197,6 @@ CMakeFiles/module_NodeCraftApp_aotstats_target.dir/clean:
 .PHONY : CMakeFiles/module_NodeCraftApp_aotstats_target.dir/clean
 
 CMakeFiles/module_NodeCraftApp_aotstats_target.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\module_NodeCraftApp_aotstats_target.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\module_NodeCraftApp_aotstats_target.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/module_NodeCraftApp_aotstats_target.dir/depend
 
