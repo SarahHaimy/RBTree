@@ -1,4 +1,5 @@
 -rootPath
+<<<<<<< HEAD
 C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp
 -cmake-output
 -output-file
@@ -13,3 +14,19 @@ C:/Qt/6.10.1/mingw_64/qml
 C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_NodeCraftApp.qrc
 C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/NodeCraftApp_raw_qml_0.qrc
 C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/resources_qrc.qrc
+=======
+C:/DSProject/RBTree/NodeCraftApp
+-cmake-output
+-output-file
+C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/qml_imports/NodeCraftApp_conf.cmake
+-importPath
+C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp
+-importPath
+C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.10.1/mingw_64/qml
+-qrcFiles
+C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_NodeCraftApp.qrc
+C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/NodeCraftApp_raw_qml_0.qrc
+C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/NodeCraftApp_raw_res_0.qrc
+>>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
