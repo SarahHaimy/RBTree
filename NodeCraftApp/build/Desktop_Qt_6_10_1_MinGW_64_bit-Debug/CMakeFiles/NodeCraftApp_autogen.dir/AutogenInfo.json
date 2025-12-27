@@ -1,6 +1,5 @@
 {
 	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-<<<<<<< HEAD
 	"BUILD_DIR" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen",
 	"CMAKE_BINARY_DIR" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
 	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
@@ -15,75 +14,6 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
-=======
-	"BUILD_DIR" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen",
-	"CMAKE_BINARY_DIR" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
-	"CMAKE_CURRENT_BINARY_DIR" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
-	"CMAKE_CURRENT_SOURCE_DIR" : "C:/DSProject/RBTree/NodeCraftApp",
-	"CMAKE_EXECUTABLE" : "C:/Qt/Tools/CMake_64/bin/cmake.exe",
-	"CMAKE_LIST_FILES" : 
-	[
-		"C:/DSProject/RBTree/NodeCraftApp/CMakeLists.txt",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qtc/package-manager/auto-setup.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeSystem.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeNinjaFindMake.cmake",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qtc/package-manager/maintenance_tool_provider.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Determine-CXX.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCompilerIdDetection.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ADSP-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMCC-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMClang-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/AppleClang-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Borland-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Cray-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CrayClang-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Embarcadero-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Fujitsu-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GHS-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/HP-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IAR-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Intel-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/MSVC-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVHPC-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVIDIA-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OrangeC-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PGI-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PathScale-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SCO-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TI-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TIClang-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Tasking-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Watcom-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XL-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake",
@@ -96,7 +26,6 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake",
-<<<<<<< HEAD
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake",
@@ -107,34 +36,6 @@
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake",
-=======
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitIncludeInfo.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitLinkInfo.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseLibraryArchitecture.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Quick/Qt6QuickConfigVersion.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Quick/Qt6QuickConfigVersionImpl.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6/Qt6Config.cmake",
@@ -190,7 +91,6 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckCXXSourceCompiles.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindPackageMessage.cmake",
-<<<<<<< HEAD
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersionImpl.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake",
@@ -226,26 +126,6 @@
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-relwithdebinfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsAdditionalTargetInfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake",
-=======
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsConfigVersion.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsConfigVersionImpl.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsConfig.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsDependencies.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsConfigVersion.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsConfigVersionImpl.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsConfig.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsDependencies.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsTargets.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsTargets-relwithdebinfo.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsAdditionalTargetInfo.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QmlTools/Qt6QmlToolsVersionlessTargets.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsTargets.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsTargets-relwithdebinfo.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsAdditionalTargetInfo.cmake",
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsVersionlessTargets.cmake",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigVersionImpl.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
@@ -261,10 +141,6 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake",
-<<<<<<< HEAD
-=======
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-relwithdebinfo.cmake",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfigVersion.cmake",
@@ -320,10 +196,6 @@
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake",
-<<<<<<< HEAD
-=======
-		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-relwithdebinfo.cmake",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsAdditionalTargetInfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
@@ -381,7 +253,6 @@
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginTargets-relwithdebinfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginAdditionalTargetInfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Gui/Qt6GuiVersionlessAliasTargets.cmake",
-<<<<<<< HEAD
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-relwithdebinfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake",
@@ -416,8 +287,6 @@
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsTargets-relwithdebinfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsAdditionalTargetInfo.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6QuickTools/Qt6QuickToolsVersionlessTargets.cmake",
-=======
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlConfigVersion.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlConfigVersionImpl.cmake",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlConfig.cmake",
@@ -1081,151 +950,78 @@
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
 		"C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
-<<<<<<< HEAD
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/qml_imports/NodeCraftApp_conf.cmake"
 	],
 	"CMAKE_SOURCE_DIR" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp",
 	"CROSS_CONFIG" : false,
 	"DEP_FILE" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/deps",
-=======
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/qml_imports/NodeCraftApp_conf.cmake"
-	],
-	"CMAKE_SOURCE_DIR" : "C:/DSProject/RBTree/NodeCraftApp",
-	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/deps",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 	"DEP_FILE_RULE_NAME" : "NodeCraftApp_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/backend/Backend.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/backend/Backend.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"FVSNT77ZGO/moc_Backend.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/backend/leaderboard.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/backend/leaderboard.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"FVSNT77ZGO/moc_leaderboard.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include/GameSession.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/include/GameSession.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"74PAWKZBZA/moc_GameSession.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include/PuzzleTypes.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/include/PuzzleTypes.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"74PAWKZBZA/moc_PuzzleTypes.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include/RBTree.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/include/RBTree.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"74PAWKZBZA/moc_RBTree.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include/corruptionapplier.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/include/corruptionapplier.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"74PAWKZBZA/moc_corruptionapplier.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include/player.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/include/player.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"74PAWKZBZA/moc_player.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include/puzzlebank.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/include/puzzlebank.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"74PAWKZBZA/moc_puzzlebank.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include/treebuilder.h",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/include/treebuilder.h",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			"74PAWKZBZA/moc_treebuilder.cpp",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/homepage.h",
 			"MU",
 			"EWIEGA46WW/moc_homepage.cpp",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/ui/gamechoice.h",
-			"MU",
-			"UYX5XTB5RZ/moc_gamechoice.cpp",
-			null
-		],
-		[
-			"C:/DSProject/RBTree/NodeCraftApp/ui/gameplay.h",
-			"MU",
-			"UYX5XTB5RZ/moc_gameplay.cpp",
-			null
-		],
-		[
-			"C:/DSProject/RBTree/NodeCraftApp/ui/startpage.h",
-			"MU",
-			"UYX5XTB5RZ/moc_startpage.cpp",
-			null
-		],
-		[
-			"C:/DSProject/RBTree/NodeCraftApp/ui/validationsuccess.h",
-			"MU",
-			"UYX5XTB5RZ/moc_validationsuccess.cpp",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-<<<<<<< HEAD
 	"INCLUDE_DIR" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/include",
 	"MOC_COMPILATION_FILE" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/mocs_compilation.cpp",
-=======
-	"INCLUDE_DIR" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/include",
-	"MOC_COMPILATION_FILE" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/mocs_compilation.cpp",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
@@ -1237,10 +1033,7 @@
 		"QT_QML_LIB",
 		"QT_QUICKCONTROLS2_LIB",
 		"QT_QUICK_LIB",
-<<<<<<< HEAD
 		"QT_WIDGETS_LIB",
-=======
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"UNICODE",
 		"WIN32",
 		"WIN64",
@@ -1257,31 +1050,19 @@
 	],
 	"MOC_INCLUDES" : 
 	[
-<<<<<<< HEAD
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/backend",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/include",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp",
-=======
-		"C:/DSProject/RBTree/NodeCraftApp/backend",
-		"C:/DSProject/RBTree/NodeCraftApp/core/include",
-		"C:/DSProject/RBTree/NodeCraftApp/core/src",
-		"C:/DSProject/RBTree/NodeCraftApp",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/6.10.1/mingw_64/include/QtQml",
 		"C:/Qt/6.10.1/mingw_64/include",
 		"C:/Qt/6.10.1/mingw_64/include/QtCore",
 		"C:/Qt/6.10.1/mingw_64/mkspecs/win32-g++",
 		"C:/Qt/6.10.1/mingw_64/include/QtQmlIntegration",
 		"C:/Qt/6.10.1/mingw_64/include/QtNetwork",
-<<<<<<< HEAD
 		"C:/Qt/6.10.1/mingw_64/include/QtWidgets",
 		"C:/Qt/6.10.1/mingw_64/include/QtGui",
 		"C:/Qt/6.10.1/mingw_64/include/QtQuick",
-=======
-		"C:/Qt/6.10.1/mingw_64/include/QtQuick",
-		"C:/Qt/6.10.1/mingw_64/include/QtGui",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 		"C:/Qt/6.10.1/mingw_64/include/QtOpenGL",
 		"C:/Qt/6.10.1/mingw_64/include/QtQuickControls2",
 		"C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++",
@@ -1310,7 +1091,6 @@
 		"-c",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
 	],
-<<<<<<< HEAD
 	"MOC_PREDEFS_FILE" : "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : 
@@ -1340,67 +1120,20 @@
 	[
 		[
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/backend/Backend.cpp",
-=======
-	"MOC_PREDEFS_FILE" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_autogen/moc_predefs.h",
-	"MOC_RELAXED_MODE" : false,
-	"MOC_SKIP" : 
-	[
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_NodeCraftApp.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/nodecraftapp_qmltyperegistrations.cpp"
-	],
-	"MULTI_CONFIG" : false,
-	"PARALLEL" : 14,
-	"PARSE_CACHE_FILE" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/NodeCraftApp_autogen.dir/ParseCache.txt",
-	"QT_MOC_EXECUTABLE" : "C:/Qt/6.10.1/mingw_64/bin/moc.exe",
-	"QT_UIC_EXECUTABLE" : "",
-	"QT_VERSION_MAJOR" : 6,
-	"QT_VERSION_MINOR" : 10,
-	"SETTINGS_FILE" : "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/NodeCraftApp_autogen.dir/AutogenUsed.txt",
-	"SOURCES" : 
-	[
-		[ "C:/DSProject/RBTree/NodeCraftApp/backend/Backend.cpp", "MU", null ],
-		[
-			"C:/DSProject/RBTree/NodeCraftApp/backend/leaderboard.cpp",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/backend/leaderboard.cpp",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/src/corruptionapplier.cpp",
-			"MU",
-			null
-		],
-		[ "C:/DSProject/RBTree/NodeCraftApp/core/src/engine.cpp", "MU", null ],
-		[
-			"C:/DSProject/RBTree/NodeCraftApp/core/src/gamesession.cpp",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src/corruptionapplier.cpp",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/src/puzzlebank.cpp",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			null
 		],
 		[
-<<<<<<< HEAD
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/core/src/engine.cpp",
 			"MU",
 			null
@@ -1427,18 +1160,6 @@
 		],
 		[
 			"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/main.cpp",
-=======
-			"C:/DSProject/RBTree/NodeCraftApp/core/src/treebuilder.cpp",
-			"MU",
-			null
-		],
-		[ "C:/DSProject/RBTree/NodeCraftApp/main.cpp", "MU", null ],
-		[ "C:/DSProject/RBTree/NodeCraftApp/ui/gamechoice.cpp", "MU", null ],
-		[ "C:/DSProject/RBTree/NodeCraftApp/ui/gameplay.cpp", "MU", null ],
-		[ "C:/DSProject/RBTree/NodeCraftApp/ui/startpage.cpp", "MU", null ],
-		[
-			"C:/DSProject/RBTree/NodeCraftApp/ui/validationsuccess.cpp",
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 			"MU",
 			null
 		]
@@ -1447,7 +1168,6 @@
 	"UIC_SEARCH_PATHS" : [],
 	"UIC_SKIP" : 
 	[
-<<<<<<< HEAD
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_NodeCraftApp.cpp",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_resources_qrc.cpp",
@@ -1460,20 +1180,6 @@
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp",
 		"C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/nodecraftapp_qmltyperegistrations.cpp"
-=======
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_NodeCraftApp_raw_qml_0.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_NodeCraftApp_raw_res_0.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_NodeCraftApp.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/Main_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/Constants_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListModel_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraft/EventListSimulator_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/App_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/firstPage_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qml/NodeCraftContent/gameChoice_qml.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.rcc/qmlcache/NodeCraftApp_qmlcache_loader.cpp",
-		"C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/nodecraftapp_qmltyperegistrations.cpp"
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 	],
 	"UIC_UI_FILES" : [],
 	"USE_BETTER_GRAPH" : true,

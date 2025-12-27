@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # Install script for directory: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp
-=======
-# Install script for directory: C:/DSProject/RBTree/NodeCraftApp
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -56,10 +52,6 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-<<<<<<< HEAD
   file(WRITE "C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/${CMAKE_INSTALL_MANIFEST}"
-=======
-  file(WRITE "C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/${CMAKE_INSTALL_MANIFEST}"
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

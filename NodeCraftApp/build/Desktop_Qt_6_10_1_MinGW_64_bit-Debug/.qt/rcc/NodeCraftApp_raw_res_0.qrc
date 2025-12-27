@@ -1,13 +1,6 @@
 <RCC>
   <qresource prefix="/NodeCraftApp/">
-<<<<<<< HEAD
     <file alias="resources.qrc">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/resources.qrc</file>
-=======
-    <file alias="ui/gamechoice.ui">C:/DSProject/RBTree/NodeCraftApp/ui/gamechoice.ui</file>
-    <file alias="ui/gameplay.ui">C:/DSProject/RBTree/NodeCraftApp/ui/gameplay.ui</file>
-    <file alias="ui/startpage.ui">C:/DSProject/RBTree/NodeCraftApp/ui/startpage.ui</file>
-    <file alias="ui/validationsuccess.ui">C:/DSProject/RBTree/NodeCraftApp/ui/validationsuccess.ui</file>
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
   </qresource>
 </RCC>
 

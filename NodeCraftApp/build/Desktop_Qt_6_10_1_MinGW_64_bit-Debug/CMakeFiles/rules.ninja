@@ -25,7 +25,6 @@ rule CXX_COMPILER__NodeCraftApp_unscanned_Debug
 # Rule for linking CXX executable.
 
 rule CXX_EXECUTABLE_LINKER__NodeCraftApp_Debug
-<<<<<<< HEAD
   command = C:\WINDOWS\system32\cmd.exe /C "$PRE_LINK && C:\Qt\Tools\mingw1310_64\bin\g++.exe $FLAGS $LINK_FLAGS $in -o $TARGET_FILE -Wl,--out-implib,$TARGET_IMPLIB -Wl,--major-image-version,0,--minor-image-version,0 $LINK_PATH $LINK_LIBRARIES && $POST_BUILD"
   description = Linking CXX executable $TARGET_FILE
   restat = $RESTAT
@@ -46,9 +45,6 @@ rule CXX_COMPILER__MyApp_unscanned_Debug
 
 rule CXX_EXECUTABLE_LINKER__MyApp_Debug
   command = C:\WINDOWS\system32\cmd.exe /C "$PRE_LINK && C:\Qt\Tools\mingw1310_64\bin\g++.exe $FLAGS $LINK_FLAGS $in -o $TARGET_FILE -Wl,--out-implib,$TARGET_IMPLIB -Wl,--major-image-version,0,--minor-image-version,0 $LINK_PATH $LINK_LIBRARIES && $POST_BUILD"
-=======
-  command = C:\Windows\system32\cmd.exe /C "$PRE_LINK && C:\Qt\Tools\mingw1310_64\bin\g++.exe $FLAGS $LINK_FLAGS $in -o $TARGET_FILE -Wl,--out-implib,$TARGET_IMPLIB -Wl,--major-image-version,0,--minor-image-version,0 $LINK_PATH $LINK_LIBRARIES && $POST_BUILD"
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
   description = Linking CXX executable $TARGET_FILE
   restat = $RESTAT
 
@@ -65,11 +61,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-<<<<<<< HEAD
   command = C:\Qt\Tools\CMake_64\bin\cmake.exe --regenerate-during-build -SC:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp -BC:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\Desktop_Qt_6_10_1_MinGW_64_bit-Debug
-=======
-  command = C:\Qt\Tools\CMake_64\bin\cmake.exe --regenerate-during-build -SC:\DSProject\RBTree\NodeCraftApp -BC:\DSProject\RBTree\NodeCraftApp\build\Desktop_Qt_6_10_1_MinGW_64_bit-Debug
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
   description = Re-running CMake...
   generator = 1
 

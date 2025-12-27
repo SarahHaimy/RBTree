@@ -50,22 +50,10 @@ qt_add_qml_module(NodeCraftApp
         qml/NodeCraftContent/App.qml
         qml/NodeCraftContent/firstPage.qml
         qml/NodeCraftContent/gameChoice.qml
-<<<<<<< HEAD
     SOURCES
         homepage.cpp
         backend/Backend.cpp
 
-=======
-        SOURCES backend/Backend.h
-SOURCES ui/gamechoice.h ui/gamechoice.cpp
-RESOURCES ui/gamechoice.ui
-SOURCES ui/gameplay.h ui/gameplay.cpp
-RESOURCES ui/gameplay.ui
-SOURCES ui/startpage.h ui/startpage.cpp
-RESOURCES ui/startpage.ui
-SOURCES ui/validationsuccess.h ui/validationsuccess.cpp
-RESOURCES ui/validationsuccess.ui
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 )
 
 

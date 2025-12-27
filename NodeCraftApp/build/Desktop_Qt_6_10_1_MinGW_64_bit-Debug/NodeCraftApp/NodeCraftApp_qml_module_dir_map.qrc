@@ -1,10 +1,6 @@
 <RCC>
   <qresource prefix="/">
-<<<<<<< HEAD
     <file alias="/NodeCraftApp">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp</file>
-=======
-    <file alias="/NodeCraftApp">C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp</file>
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
 
   </qresource>
 </RCC>

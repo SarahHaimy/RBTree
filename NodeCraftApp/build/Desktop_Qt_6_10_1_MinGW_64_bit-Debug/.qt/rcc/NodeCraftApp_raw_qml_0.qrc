@@ -1,6 +1,5 @@
 <RCC>
   <qresource prefix="/NodeCraftApp/">
-<<<<<<< HEAD
     <file alias="qml/Main.qml">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/Main.qml</file>
     <file alias="qml/NodeCraft/Constants.qml">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml</file>
     <file alias="qml/NodeCraft/EventListModel.qml">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml</file>
@@ -8,15 +7,6 @@
     <file alias="qml/NodeCraftContent/App.qml">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml</file>
     <file alias="qml/NodeCraftContent/firstPage.qml">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml</file>
     <file alias="qml/NodeCraftContent/gameChoice.qml">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml</file>
-=======
-    <file alias="qml/Main.qml">C:/DSProject/RBTree/NodeCraftApp/qml/Main.qml</file>
-    <file alias="qml/NodeCraft/Constants.qml">C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml</file>
-    <file alias="qml/NodeCraft/EventListModel.qml">C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml</file>
-    <file alias="qml/NodeCraft/EventListSimulator.qml">C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml</file>
-    <file alias="qml/NodeCraftContent/App.qml">C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml</file>
-    <file alias="qml/NodeCraftContent/firstPage.qml">C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml</file>
-    <file alias="qml/NodeCraftContent/gameChoice.qml">C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml</file>
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3
   </qresource>
 </RCC>
 

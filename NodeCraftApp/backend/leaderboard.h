@@ -1,6 +1,5 @@
-#ifndef LEADERBOARD_H
-#define LEADERBOARD_H
-
+#ifndef MAINWINDOW_H
+#define MAINWINDOW_H
 #include <QMainWindow>
 #include <QVector>
 #include "RBTree.h"
@@ -8,31 +7,31 @@
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
-    class Leaderboard;
+class Leaderboard;
 }
 QT_END_NAMESPACE
+
 
 class Leaderboard : public QMainWindow
 {
     Q_OBJECT
 
 public:
-    explicit Leaderboard(QWidget* parent = nullptr);
+    Leaderboard(QWidget *parent = nullptr);
     ~Leaderboard();
 
+
 private:
-    Ui::Leaderboard* ui;
-    RBTree<Player> leaderboardTree;
+    Ui::MainWindow *ui;
+    RBTree<Player> leaderboard;
     QString currentPlayerName;
     QString currentDifficulty;
-    void addPlayerToLeaderboard(const Player& player);
-    void updateLeaderboardDisplay();                    
-    void loadLeaderboard();                             
-    void saveLeaderboard();                             
-
+    void addPlayerToLeaderboard(const QString& playerName, const QString& difficulty);
+    void updateLeaderboardDisplay();
+    void loadLeaderboard();
+    void saveLeaderboard();
 private slots:
     void on_loginButton_clicked();
     void on_finishButton_clicked();
 };
-
-#endif
+#endif // MAINWINDOW_H

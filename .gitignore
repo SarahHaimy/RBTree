@@ -36,5 +36,3 @@ bin/
 obj/
 *.user
 *.suo
-
-NodeCraftApp/build/

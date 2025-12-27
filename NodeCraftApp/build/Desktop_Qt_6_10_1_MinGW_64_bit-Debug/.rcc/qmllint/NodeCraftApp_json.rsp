@@ -1,6 +1,5 @@
 --bare
 -I
-<<<<<<< HEAD
 C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
 -I
 C:/Qt/6.10.1/mingw_64/qml
@@ -19,23 +18,3 @@ C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPa
 C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
 --json
 C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_qmllint.json
-=======
-C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
--I
-C:/Qt/6.10.1/mingw_64/qml
---resource
-C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_NodeCraftApp.qrc
---resource
-C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/NodeCraftApp_raw_qml_0.qrc
---resource
-C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/NodeCraftApp_raw_res_0.qrc
-C:/DSProject/RBTree/NodeCraftApp/qml/Main.qml
-C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
-C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
-C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
-C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
-C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
-C:/DSProject/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
---json
-C:/DSProject/RBTree/NodeCraftApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/NodeCraftApp_qmllint.json
->>>>>>> fcac033c291d49fff5b20a566860f46ae53723c3

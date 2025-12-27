@@ -46,7 +46,7 @@ Leaderboard::~Leaderboard()
 
 void Leaderboard::addPlayerToLeaderboard(const Player& player)
 {
-    
+    p.addScore(difficulty);
     leaderboardTree.insertNode(player); 
     updateLeaderboardDisplay();
     saveLeaderboard();
