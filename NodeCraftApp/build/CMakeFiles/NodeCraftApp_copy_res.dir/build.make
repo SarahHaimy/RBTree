@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
 
 # Utility rule file for NodeCraftApp_copy_res.
 
@@ -68,8 +68,9 @@ include CMakeFiles/NodeCraftApp_copy_res.dir/progress.make
 CMakeFiles/NodeCraftApp_copy_res: .qt/NodeCraftApp_res.txt
 
 .qt/NodeCraftApp_res.txt: C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying NodeCraftApp qml resources into build dir"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/NodeCraftApp_res.cmake -P C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
+.qt/NodeCraftApp_res.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/resources.qrc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying NodeCraftApp qml resources into build dir"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/NodeCraftApp_res.cmake -P C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 
 NodeCraftApp_copy_res: .qt/NodeCraftApp_res.txt
 NodeCraftApp_copy_res: CMakeFiles/NodeCraftApp_copy_res
@@ -85,6 +86,6 @@ CMakeFiles/NodeCraftApp_copy_res.dir/clean:
 .PHONY : CMakeFiles/NodeCraftApp_copy_res.dir/clean
 
 CMakeFiles/NodeCraftApp_copy_res.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_copy_res.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_copy_res.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/NodeCraftApp_copy_res.dir/depend
 

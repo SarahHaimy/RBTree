@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
 
 # Utility rule file for NodeCraftApp_qmlimportscan.
 
@@ -70,15 +70,17 @@ CMakeFiles/NodeCraftApp_qmlimportscan: .qt/qml_imports/NodeCraftApp_build.cmake
 .qt/qml_imports/NodeCraftApp_build.cmake: C:/Qt/6.10.1/mingw_64/bin/qmlimportscanner.exe
 .qt/qml_imports/NodeCraftApp_build.cmake: .qt/rcc/qmake_NodeCraftApp.qrc
 .qt/qml_imports/NodeCraftApp_build.cmake: .qt/rcc/NodeCraftApp_raw_qml_0.qrc
-.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
-.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
-.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
-.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
-.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
-.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
-.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for NodeCraftApp"
-	cd /d C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp && call C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlimportscanner.exe @C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/qml_imports/NodeCraftApp_build.rsp
+.qt/qml_imports/NodeCraftApp_build.cmake: .qt/rcc/NodeCraftApp_raw_res_0.qrc
+.qt/qml_imports/NodeCraftApp_build.cmake: .qt/rcc/resources_qrc.qrc
+.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/Main.qml
+.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+.qt/qml_imports/NodeCraftApp_build.cmake: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for NodeCraftApp"
+	cd /d C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp && call C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmlimportscanner.exe @C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/qml_imports/NodeCraftApp_build.rsp
 
 NodeCraftApp_qmlimportscan: .qt/qml_imports/NodeCraftApp_build.cmake
 NodeCraftApp_qmlimportscan: CMakeFiles/NodeCraftApp_qmlimportscan
@@ -94,6 +96,6 @@ CMakeFiles/NodeCraftApp_qmlimportscan.dir/clean:
 .PHONY : CMakeFiles/NodeCraftApp_qmlimportscan.dir/clean
 
 CMakeFiles/NodeCraftApp_qmlimportscan.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_qmlimportscan.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_qmlimportscan.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/NodeCraftApp_qmlimportscan.dir/depend
 

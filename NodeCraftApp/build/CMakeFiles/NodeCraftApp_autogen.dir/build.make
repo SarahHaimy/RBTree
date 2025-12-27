@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
 
 # Utility rule file for NodeCraftApp_autogen.
 
@@ -68,10 +68,11 @@ include CMakeFiles/NodeCraftApp_autogen.dir/progress.make
 CMakeFiles/NodeCraftApp_autogen: NodeCraftApp_autogen/timestamp
 
 NodeCraftApp_autogen/timestamp: C:/Qt/6.10.1/mingw_64/bin/moc.exe
+NodeCraftApp_autogen/timestamp: C:/Qt/6.10.1/mingw_64/bin/uic.exe
 NodeCraftApp_autogen/timestamp: CMakeFiles/NodeCraftApp_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target NodeCraftApp"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/AutogenInfo.json ""
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target NodeCraftApp"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/AutogenInfo.json ""
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp_autogen/timestamp
 
 NodeCraftApp_autogen: CMakeFiles/NodeCraftApp_autogen
 NodeCraftApp_autogen: NodeCraftApp_autogen/timestamp
@@ -87,6 +88,6 @@ CMakeFiles/NodeCraftApp_autogen.dir/clean:
 .PHONY : CMakeFiles/NodeCraftApp_autogen.dir/clean
 
 CMakeFiles/NodeCraftApp_autogen.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_autogen.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_autogen.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/NodeCraftApp_autogen.dir/depend
 

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/NodeCraftApp/">
+    <file alias="resources.qrc">C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/resources.qrc</file>
+  </qresource>
+</RCC>
+

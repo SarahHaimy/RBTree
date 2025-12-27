@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
 
 # Utility rule file for all_qmltyperegistrations.
 
@@ -77,6 +77,6 @@ CMakeFiles/all_qmltyperegistrations.dir/clean:
 .PHONY : CMakeFiles/all_qmltyperegistrations.dir/clean
 
 CMakeFiles/all_qmltyperegistrations.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\all_qmltyperegistrations.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\all_qmltyperegistrations.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/all_qmltyperegistrations.dir/depend
 

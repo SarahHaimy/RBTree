@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
 
 # Utility rule file for NodeCraftApp_qmltyperegistration.
 
@@ -74,38 +74,40 @@ nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/bin/qmltyperegistra
 nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6core_metatypes.json
 nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6qml_metatypes.json
 nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6network_metatypes.json
-nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6quick_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6widgets_metatypes.json
 nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6gui_metatypes.json
+nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6quick_metatypes.json
 nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6opengl_metatypes.json
 nodecraftapp_qmltyperegistrations.cpp: C:/Qt/6.10.1/mingw_64/metatypes/qt6quickcontrols2_metatypes.json
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target NodeCraftApp"
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp/NodeCraftApp.qmltypes --import-name=NodeCraftApp --major-version=254 --minor-version=254 @C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/qmltypes/NodeCraftApp_foreign_types.txt -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/nodecraftapp_qmltyperegistrations.cpp C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/qmltypes
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/qmltypes/NodeCraftApp.qmltypes
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target NodeCraftApp"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp/NodeCraftApp.qmltypes --import-name=NodeCraftApp --major-version=1 --minor-version=0 @C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/qmltypes/NodeCraftApp_foreign_types.txt -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/nodecraftapp_qmltyperegistrations.cpp C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/qmltypes
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/qmltypes/NodeCraftApp.qmltypes
 
 NodeCraftApp/NodeCraftApp.qmltypes: nodecraftapp_qmltyperegistrations.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate NodeCraftApp\NodeCraftApp.qmltypes
 
 meta_types/qt6nodecraftapp_metatypes.json: meta_types/qt6nodecraftapp_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating meta_types/qt6nodecraftapp_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating meta_types/qt6nodecraftapp_metatypes.json"
 	C:\Qt\Tools\CMake_64\bin\cmake.exe -E true
 
 meta_types/qt6nodecraftapp_metatypes.json.gen: C:/Qt/6.10.1/mingw_64/bin/moc.exe
 meta_types/qt6nodecraftapp_metatypes.json.gen: meta_types/NodeCraftApp_json_file_list.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Running moc --collect-json for target NodeCraftApp"
-	C:\Qt\6.10.1\mingw_64\bin\moc.exe -o C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json.gen --collect-json @C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E copy_if_different C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json.gen C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Running moc --collect-json for target NodeCraftApp"
+	C:\Qt\6.10.1\mingw_64\bin\moc.exe -o C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json.gen --collect-json @C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E copy_if_different C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json.gen C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/meta_types/qt6nodecraftapp_metatypes.json
 
 meta_types/NodeCraftApp_json_file_list.txt: C:/Qt/6.10.1/mingw_64/bin/cmake_automoc_parser.exe
 meta_types/NodeCraftApp_json_file_list.txt: NodeCraftApp_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Running AUTOMOC file extraction for target NodeCraftApp"
-	C:\Qt\6.10.1\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/ParseCache.txt --cmake-autogen-info-file C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/AutogenInfo.json --output-file-path C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt --timestamp-file-path C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt.timestamp --cmake-autogen-include-dir-path C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp_autogen/include
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Running AUTOMOC file extraction for target NodeCraftApp"
+	C:\Qt\6.10.1\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/ParseCache.txt --cmake-autogen-info-file C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/AutogenInfo.json --output-file-path C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt --timestamp-file-path C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/meta_types/NodeCraftApp_json_file_list.txt.timestamp --cmake-autogen-include-dir-path C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp_autogen/include
 
 NodeCraftApp_autogen/timestamp: C:/Qt/6.10.1/mingw_64/bin/moc.exe
+NodeCraftApp_autogen/timestamp: C:/Qt/6.10.1/mingw_64/bin/uic.exe
 NodeCraftApp_autogen/timestamp: CMakeFiles/NodeCraftApp_qmltyperegistration.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Automatic MOC and UIC for target NodeCraftApp"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/AutogenInfo.json ""
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/NodeCraftApp_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Automatic MOC and UIC for target NodeCraftApp"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/CMakeFiles/NodeCraftApp_autogen.dir/AutogenInfo.json ""
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/NodeCraftApp_autogen/timestamp
 
 NodeCraftApp_qmltyperegistration: CMakeFiles/NodeCraftApp_qmltyperegistration
 NodeCraftApp_qmltyperegistration: NodeCraftApp/NodeCraftApp.qmltypes
@@ -126,6 +128,6 @@ CMakeFiles/NodeCraftApp_qmltyperegistration.dir/clean:
 .PHONY : CMakeFiles/NodeCraftApp_qmltyperegistration.dir/clean
 
 CMakeFiles/NodeCraftApp_qmltyperegistration.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_qmltyperegistration.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_qmltyperegistration.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/NodeCraftApp_qmltyperegistration.dir/depend
 

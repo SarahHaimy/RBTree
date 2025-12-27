@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
 
 # Utility rule file for NodeCraftApp_copy_qml.
 
@@ -68,15 +68,15 @@ include CMakeFiles/NodeCraftApp_copy_qml.dir/progress.make
 CMakeFiles/NodeCraftApp_copy_qml: .qt/NodeCraftApp_qml.txt
 
 .qt/NodeCraftApp_qml.txt: C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
-.qt/NodeCraftApp_qml.txt: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
-.qt/NodeCraftApp_qml.txt: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
-.qt/NodeCraftApp_qml.txt: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
-.qt/NodeCraftApp_qml.txt: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
-.qt/NodeCraftApp_qml.txt: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
-.qt/NodeCraftApp_qml.txt: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
-.qt/NodeCraftApp_qml.txt: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying NodeCraftApp qml sources into build dir"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/NodeCraftApp_qml.cmake -P C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
+.qt/NodeCraftApp_qml.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/Main.qml
+.qt/NodeCraftApp_qml.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+.qt/NodeCraftApp_qml.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+.qt/NodeCraftApp_qml.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+.qt/NodeCraftApp_qml.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+.qt/NodeCraftApp_qml.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+.qt/NodeCraftApp_qml.txt: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying NodeCraftApp qml sources into build dir"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/NodeCraftApp_qml.cmake -P C:/Qt/6.10.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 
 NodeCraftApp_copy_qml: .qt/NodeCraftApp_qml.txt
 NodeCraftApp_copy_qml: CMakeFiles/NodeCraftApp_copy_qml
@@ -92,6 +92,6 @@ CMakeFiles/NodeCraftApp_copy_qml.dir/clean:
 .PHONY : CMakeFiles/NodeCraftApp_copy_qml.dir/clean
 
 CMakeFiles/NodeCraftApp_copy_qml.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_copy_qml.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_copy_qml.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/NodeCraftApp_copy_qml.dir/depend
 

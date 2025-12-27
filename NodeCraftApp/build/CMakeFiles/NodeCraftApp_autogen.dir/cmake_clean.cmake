@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/NodeCraftApp_autogen"
+  "NodeCraftApp_autogen/include/ui/ui_mainwindow.h"
   "NodeCraftApp_autogen/mocs_compilation.cpp"
   "NodeCraftApp_autogen/timestamp"
 )

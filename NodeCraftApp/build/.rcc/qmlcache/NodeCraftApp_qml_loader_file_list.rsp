@@ -1,7 +1,11 @@
 --resource
-C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc
+C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/qmake_NodeCraftApp.qrc
 --resource
-C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc
+C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_qml_0.qrc
+--resource
+C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/NodeCraftApp_raw_res_0.qrc
+--resource
+C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.qt/rcc/resources_qrc.qrc
 /NodeCraftApp/qml/Main.qml
 /NodeCraftApp/qml/NodeCraft/Constants.qml
 /NodeCraftApp/qml/NodeCraft/EventListModel.qml

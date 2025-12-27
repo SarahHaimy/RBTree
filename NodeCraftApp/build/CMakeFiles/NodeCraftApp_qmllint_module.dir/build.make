@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp
+CMAKE_SOURCE_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build
+CMAKE_BINARY_DIR = C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build
 
 # Utility rule file for NodeCraftApp_qmllint_module.
 
@@ -66,15 +66,15 @@ include CMakeFiles/NodeCraftApp_qmllint_module.dir/compiler_depend.make
 include CMakeFiles/NodeCraftApp_qmllint_module.dir/progress.make
 
 CMakeFiles/NodeCraftApp_qmllint_module: C:/Qt/6.10.1/mingw_64/bin/qmllint.exe
-CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/Main.qml
-CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
-CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
-CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
-CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
-CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
-CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
+CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/Main.qml
+CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/Constants.qml
+CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListModel.qml
+CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraft/EventListSimulator.qml
+CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/App.qml
+CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/firstPage.qml
+CMakeFiles/NodeCraftApp_qmllint_module: C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/qml/NodeCraftContent/gameChoice.qml
 CMakeFiles/NodeCraftApp_qmllint_module: .rcc/qmllint/NodeCraftApp_module.rsp
-	cd /d C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp && call C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmllint.exe @C:/Users/Mohab/Desktop/SWProject/TBS/RBTree/NodeCraftApp/build/.rcc/qmllint/NodeCraftApp_module.rsp
+	cd /d C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp && call C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.10.1/mingw_64/bin/qmllint.exe @C:/Users/20101/Documents/GitHub/RBTree/NodeCraftApp/build/.rcc/qmllint/NodeCraftApp_module.rsp
 
 NodeCraftApp_qmllint_module: CMakeFiles/NodeCraftApp_qmllint_module
 NodeCraftApp_qmllint_module: CMakeFiles/NodeCraftApp_qmllint_module.dir/build.make
@@ -89,6 +89,6 @@ CMakeFiles/NodeCraftApp_qmllint_module.dir/clean:
 .PHONY : CMakeFiles/NodeCraftApp_qmllint_module.dir/clean
 
 CMakeFiles/NodeCraftApp_qmllint_module.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build C:\Users\Mohab\Desktop\SWProject\TBS\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_qmllint_module.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build C:\Users\20101\Documents\GitHub\RBTree\NodeCraftApp\build\CMakeFiles\NodeCraftApp_qmllint_module.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/NodeCraftApp_qmllint_module.dir/depend
 
