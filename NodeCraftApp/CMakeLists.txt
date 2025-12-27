@@ -56,6 +56,8 @@ SOURCES ui/startpage.h ui/startpage.cpp
 RESOURCES ui/startpage.ui
 SOURCES ui/validationsuccess.h ui/validationsuccess.cpp
 RESOURCES ui/validationsuccess.ui
+SOURCES ui/homepage.h ui/homepage.cpp
+RESOURCES ui/homepage.ui
 )
 
 # Link Qt libraries
