@@ -2,20 +2,21 @@
 #define HOMEPAGE_H
 
 #include <QWidget>
+#include <QMainWindow>
+#include "GameSession.h"
 #include "ui_homepage.h"
-#include "player.h"
 
-class homepage : public QWidget
+class homepage : public QMainWindow
 {
     Q_OBJECT  // Required for signals/slots
 
 public:
-    explicit homepage(player* p, QWidget *parent = nullptr);
+    explicit homepage(GameSession* session, QWidget *parent = nullptr);
     ~homepage();
 
 private:
     Ui::homepage *ui;
-    player* currentPlayer;
+    GameSession* currentSession;
 
 private slots:
     void easyClicked(bool checked = false);

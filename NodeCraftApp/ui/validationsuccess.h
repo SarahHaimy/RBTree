@@ -1,22 +1,45 @@
-#ifndef VALIDATIONSUCCESS_H
-#define VALIDATIONSUCCESS_H
+#pragma once
 
-#include <QDialog>
+#include <QMainWindow>
+#include <QLabel>
+#include <QVector>
+#include <QMap>
+#include <QEvent>
+#include <QPainter>
+
+#include "GameSession.h"
+#include "RBTree.h"
 
 namespace Ui {
 class ValidationSuccess;
 }
 
-class ValidationSuccess : public QDialog
+class ValidationSuccess : public QMainWindow
 {
     Q_OBJECT
 
 public:
-    explicit ValidationSuccess(QWidget *parent = nullptr);
+    explicit ValidationSuccess(GameSession* session, QWidget* parent = nullptr);
     ~ValidationSuccess();
 
-private:
-    Ui::ValidationSuccess *ui;
-};
+protected:
+    bool eventFilter(QObject* obj, QEvent* event) override;
 
-#endif // VALIDATIONSUCCESS_H
+private slots:
+    void on_homeButton_clicked();
+    void on_leaderboardButton_clicked();
+    void on_nextButton_clicked();
+
+private:
+    Ui::ValidationSuccess* ui;
+    GameSession* currentSession;
+
+    QVector<QLabel*> nodeLabels;
+    QMap<int, QPoint> nodePositions;
+
+    void updateScoreUI();
+    void updateCongratulationsText();
+    void renderTree();
+    void clearTreeUI();
+    void createNodeLabel(int key, Color color, int x, int y);
+};

@@ -24,7 +24,6 @@ void CorruptionApplier::applyOne(RBTree<int>& tree, const Corruption& c)
         Node<int>* x = tree.findNode(c.keyA);
         if (x == nil) return;
         if (x == root) return;
-        if (x->parent == nil) return;
 
         x->color = RED;
         x->parent->color = RED;

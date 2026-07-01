@@ -1,5 +1,6 @@
 #include "puzzlebank.h"
 #include <iostream>
+#include <QRandomGenerator>
 //#include <QRandomGenerator>
 using namespace std;
 
@@ -21,11 +22,11 @@ static const int M5_KEYS[] = {35, 18, 52, 9, 27, 44, 63, 4, 12, 22, 31};
 // -----------------------------
 // HARD puzzle key arrays
 // -----------------------------
-static const int H1_KEYS[] = {40, 20, 60, 10, 30, 50, 70, 5, 15, 25, 35, 45, 55, 65, 75};
-static const int H2_KEYS[] = {100, 50, 150, 25, 75, 125, 175, 10, 35, 60, 90, 110, 140, 160, 190};
-static const int H3_KEYS[] = {70, 35, 105, 20, 50, 90, 120, 10, 30, 40, 60, 80, 95, 115, 130};
-static const int H4_KEYS[] = {55, 28, 82, 14, 42, 68, 96, 7, 21, 35, 49, 62, 75, 89, 110};
-static const int H5_KEYS[] = {60, 30, 90, 15, 45, 75, 105, 8, 22, 37, 52, 67, 83, 98, 115};
+static const int H1_KEYS[] = {40, 20, 60, 10, 30, 50, 70};
+static const int H2_KEYS[] = {50, 25, 75, 15, 35, 65, 85};
+static const int H3_KEYS[] = {30, 15, 45, 7, 22, 37, 52};
+static const int H4_KEYS[] = {60, 30, 90, 20, 40, 80, 100};
+static const int H5_KEYS[] = {25, 12, 38, 6, 18, 32, 45};
 
 static const Corruption E1_CORR[] = { {CorruptionType::RootRed, 0} };
 static const Corruption E2_CORR[] = { {CorruptionType::RootRed, 0} };
@@ -51,7 +52,7 @@ static const Corruption M5_CORR[] = {
     {CorruptionType::RedRedWithParent, 22}
 };
 
-// HARD: 2 corruptions (more challenging)
+/*// HARD: 2 corruptions (more challenging)
 static const Corruption H1_CORR[] = {
     {CorruptionType::BlackHeight,      25},
     {CorruptionType::RedRedWithParent, 15}
@@ -71,7 +72,7 @@ static const Corruption H4_CORR[] = {
 static const Corruption H5_CORR[] = {
     {CorruptionType::BlackHeight,      67},
     {CorruptionType::RedRedWithParent, 37}
-};
+};*/
 
 // =========================================================
 // 3) PUZZLE ARRAYS (5 per difficulty)
@@ -94,11 +95,11 @@ static const PuzzleDef MEDIUM_PUZZLES[] = {
 };
 
 static const PuzzleDef HARD_PUZZLES[] = {
-    {"H1", Difficulty::Hard, H1_KEYS, 15, H1_CORR, 2},
-    {"H2", Difficulty::Hard, H2_KEYS, 15, H2_CORR, 2},
-    {"H3", Difficulty::Hard, H3_KEYS, 15, H3_CORR, 2},
-    {"H4", Difficulty::Hard, H4_KEYS, 15, H4_CORR, 2},
-    {"H5", Difficulty::Hard, H5_KEYS, 15, H5_CORR, 2}
+    {"H1", Difficulty::Hard, H1_KEYS, 7, nullptr, 0},
+    {"H2", Difficulty::Hard, H2_KEYS, 7, nullptr, 0},
+    {"H3", Difficulty::Hard, H3_KEYS, 7, nullptr, 0},
+    {"H4", Difficulty::Hard, H4_KEYS, 7, nullptr, 0},
+    {"H5", Difficulty::Hard, H5_KEYS, 7, nullptr, 0}
 };
 
 int PuzzleBank::count(Difficulty diff)

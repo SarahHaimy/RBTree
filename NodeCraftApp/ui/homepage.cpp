@@ -5,19 +5,24 @@
 #include <QLabel>
 #include <QPushButton>
 #include <QString>
+#include <qqmlapplicationengine.h>
+#include <QQmlContext>
 #include "player.h"
+#include "GameSession.h"
+#include "gameplay.h"
+#include "ui_gameplay.h"
 
-homepage::homepage(player* p, QWidget *parent)
-    : QWidget(parent),
+homepage::homepage(GameSession *session, QWidget *parent)
+    : QMainWindow(parent),
     ui(new Ui::homepage),
-    currentPlayer(p)
+    currentSession(session)
 {
     ui->setupUi(this);
 
     // ----------------- Set player info -----------------
-    ui->nameLabel->setText(QString::fromStdString(currentPlayer->getName()));
-    ui->idLabel->setText(QString::number(currentPlayer->getId()));
-    ui->scoreLabel->setText(QString::number(currentPlayer->getScore()));
+    ui->nameLabel->setText(QString::fromStdString(currentSession->getPlayer()->getName()));
+    ui->idLabel->setText(QString::number(currentSession->getPlayer()->getId()));
+    ui->scoreLabel->setText(QString::number(currentSession->getPlayer()->getScore()));
 
     // ----------------- Set difficulty icons -----------------
     ui->easyLabel->setPixmap(QPixmap(":/images/easy.png").scaled(64,64,Qt::KeepAspectRatio));
@@ -66,21 +71,52 @@ homepage::~homepage()
 // ----------------- Slots -----------------
 void homepage::easyClicked(bool)
 {
-    currentPlayer->addScore(Difficulty::Easy);
-    ui->scoreLabel->setText(QString::number(currentPlayer->getScore()));
-    qDebug() << "Easy clicked. Score:" << currentPlayer->getScore();
+    if (!currentSession->getPlayer()) return;
+
+    // 1) Start random puzzle with Easy difficulty
+    if (!currentSession->startRandomPuzzle(Difficulty::Easy)) {
+        qDebug() << "Failed to start Easy puzzle!";
+        delete currentSession;
+        return;
+    }
+
+    // 2) Create Gameplay window
+    Gameplay* gWindow = new Gameplay(currentSession); // pass session if constructor accepts it
+    gWindow->show();
+    this->hide();
 }
 
 void homepage::mediumClicked(bool)
 {
-    currentPlayer->addScore(Difficulty::Medium);
-    ui->scoreLabel->setText(QString::number(currentPlayer->getScore()));
-    qDebug() << "Medium clicked. Score:" << currentPlayer->getScore();
+    if (!currentSession->getPlayer()) return;
+
+
+    // 1) Start random puzzle with Easy difficulty
+    if (!currentSession->startRandomPuzzle(Difficulty::Medium)) {
+        qDebug() << "Failed to start medium puzzle!";
+        delete currentSession;
+        return;
+    }
+
+    // 2) Create Gameplay window
+    Gameplay* gWindow = new Gameplay(currentSession); // pass session if constructor accepts it
+    gWindow->show();
+    this->hide();
 }
 
 void homepage::hardClicked(bool)
 {
-    currentPlayer->addScore(Difficulty::Hard);
-    ui->scoreLabel->setText(QString::number(currentPlayer->getScore()));
-    qDebug() << "Hard clicked. Score:" << currentPlayer->getScore();
+    if (!currentSession->getPlayer()) return;
+
+    // 1) Start random puzzle with Easy difficulty
+    if (!currentSession->startRandomPuzzle(Difficulty::Hard)) {
+        qDebug() << "Failed to start Easy puzzle!";
+        delete currentSession;
+        return;
+    }
+
+    // 2) Create Gameplay window
+    Gameplay* gWindow = new Gameplay(currentSession); // pass session if constructor accepts it
+    gWindow->show();
+    this->hide();
 }

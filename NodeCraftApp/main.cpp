@@ -1,22 +1,19 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
 #include <QQmlContext>
+#include "GameSession.h"
 #include "backend/Backend.h"
+#include <QApplication>
+#include "ui/startpage.h"
+
 
 int main(int argc, char *argv[])
 {
-    QGuiApplication app(argc, argv);
+    QApplication a(argc, argv);
 
-    Backend backend;
+    startPage w;
 
-    QQmlApplicationEngine engine;
-    engine.rootContext()->setContextProperty("backend", &backend);
+    w.show();
 
-    // Load firstPage.qml
-    engine.load(QUrl(QStringLiteral("qrc:/NodeCraftApp/qml/NodeCraftContent/App.qml")));
-
-    if (engine.rootObjects().isEmpty())
-        return -1;
-
-    return app.exec();
+    return a.exec();
 }

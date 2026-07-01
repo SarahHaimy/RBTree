@@ -1,3 +1,4 @@
+#pragma once
 #include <string>
 #include <PuzzleTypes.h>
 using namespace std;
@@ -10,6 +11,17 @@ class player
     int score;
 
 public:
+    player ()
+    {
+        name = "";
+        score = 0;
+        id = next_id++;
+    }
+    player(string name, int score){
+        this->name = name;
+        this->score=score;
+        this->id=next_id++;
+    }
     player(string name)
     {
         this->name=name;
@@ -40,18 +52,28 @@ void addScore(Difficulty difficulty)
         case Difficulty::Easy:
         {
             score++;
+            break;
         }
         case Difficulty::Medium:
         {
             score=score+2;
+            break;
         }
         case Difficulty::Hard:
         {
             score=score+3;
+            break;
         }
     }
 }
 
-
+bool operator<(const player& other) const
+{
+    if (score != other.score)
+        return score < other.score;
+    if (id != other.id)
+        return id < other.id;
+    return name < other.name;
+}
 
 };
