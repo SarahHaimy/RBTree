@@ -33,7 +33,18 @@ jobs:
           target: 'wasm'
           arch: 'wasm_singlethread'
           dir: '${{ github.workspace }}/qt-wasm'
-
+          
+      - name: Fix Linux/WASM includes
+        run: |
+          sed -i '/QQmlApplicationEngine\|QQmlContext\|qqmlapplicationengine\|backend\/Backend\.h/d' \
+            NodeCraftApp/main.cpp NodeCraftApp/ui/homepage.cpp
+          sed -i 's/"Gameplay\.h"/"gameplay.h"/g; s/"ui_Gameplay\.h"/"ui_gameplay.h"/g' \
+            NodeCraftApp/ui/gameplay.cpp NodeCraftApp/ui/validationsuccess.cpp NodeCraftApp/ui/validationfailed.cpp
+          sed -i 's/"CorruptionApplier\.h"/"corruptionapplier.h"/g' \
+            NodeCraftApp/core/src/corruptionapplier.cpp NodeCraftApp/core/src/treebuilder.cpp
+          sed -i 's/core\/include/${CMAKE_CURRENT_SOURCE_DIR}\n    core\/include/' \
+            NodeCraftApp/CMakeLists.txt
+          
       - name: Configure & Build
         run: |
           command -v ninja >/dev/null || (sudo apt-get update && sudo apt-get install -y ninja-build)
