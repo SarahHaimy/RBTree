@@ -29,7 +29,7 @@ jobs:
         uses: jurplel/install-qt-action@v4
         with:
           version: '6.8.3'
-          host: 'linux'
+          host: 'all_os'
           target: 'wasm'
           arch: 'wasm_singlethread'
           dir: '${{ github.workspace }}/qt-wasm'
