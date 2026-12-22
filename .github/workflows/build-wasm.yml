@@ -39,6 +39,7 @@ jobs:
           command -v ninja >/dev/null || (sudo apt-get update && sudo apt-get install -y ninja-build)
           QT_WASM_CMAKE="$(find "${{ github.workspace }}/qt-wasm" -name qt-cmake -type f | head -n 1)"
           QT_HOST_DIR="$(find "${{ github.workspace }}/qt-host" -maxdepth 4 -type d -name 'gcc_64' | head -n 1)"
+          chmod +x "$(dirname "$QT_WASM_CMAKE")"/*
           echo "Using qt-cmake: $QT_WASM_CMAKE"
           echo "Using QT_HOST_PATH: $QT_HOST_DIR"
           "$QT_WASM_CMAKE" \
