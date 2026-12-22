@@ -94,7 +94,9 @@ void Leaderboard::saveLeaderboard()
 {
     QFile file("leaderboard.txt");
     if (!file.open(QIODevice::WriteOnly | QIODevice::Text)) {
-        QMessageBox::warning(this, "Error", "Cannot save leaderboard!");
+        auto *box = new QMessageBox(QMessageBox::Warning, "Error", "Cannot save leaderboard!", QMessageBox::Ok, this);
+        box->setAttribute(Qt::WA_DeleteOnClose);
+        box->open();
         return;
     }
 
