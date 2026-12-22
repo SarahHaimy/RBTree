@@ -20,7 +20,9 @@ void startPage::on_StartButton_clicked()
     QString playerName = ui->nameText->toPlainText().trimmed();
 
     if (playerName.isEmpty()) {
-        QMessageBox::warning(this, "Input Error", "Please enter your name!");
+        auto *box = new QMessageBox(QMessageBox::Warning, "Input Error", "Please enter your name!", QMessageBox::Ok, this);
+        box->setAttribute(Qt::WA_DeleteOnClose);
+        box->open();
         return;
     }
 
