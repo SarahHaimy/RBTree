@@ -36,14 +36,19 @@ jobs:
 
       - name: Configure & Build
         run: |
-          "${{ github.workspace }}/qt-wasm/6.8.3/wasm_singlethread/bin/qt-cmake" \
+          command -v ninja >/dev/null || (sudo apt-get update && sudo apt-get install -y ninja-build)
+          QT_WASM_CMAKE="$(find "${{ github.workspace }}/qt-wasm" -name qt-cmake -type f | head -n 1)"
+          QT_HOST_DIR="$(find "${{ github.workspace }}/qt-host" -maxdepth 4 -type d -name 'gcc_64' | head -n 1)"
+          echo "Using qt-cmake: $QT_WASM_CMAKE"
+          echo "Using QT_HOST_PATH: $QT_HOST_DIR"
+          "$QT_WASM_CMAKE" \
             -S NodeCraftApp \
             -B build-wasm \
             -G Ninja \
             -DCMAKE_BUILD_TYPE=Release \
-            -DQT_HOST_PATH="${{ github.workspace }}/qt-host/6.8.3/gcc_64"
+            -DQT_HOST_PATH="$QT_HOST_DIR"
           cmake --build build-wasm --parallel
-
+          
       - name: Package static web files
         run: |
           mkdir -p dist
