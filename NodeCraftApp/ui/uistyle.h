@@ -12,18 +12,53 @@
 #include <QPen>
 #include <QFont>
 #include <QSize>
+#include <QPointer>
+#include <QTimer>
+#include <QGuiApplication>
+#include <QScreen>
 #include <algorithm>
 #include <functional>
 #include "RBTree.h"
 
 namespace UiStyle {
 
+inline void syncWindowToScreen(QMainWindow* win)
+{
+    if (!win) return;
+    QScreen* screen = QGuiApplication::primaryScreen();
+    if (!screen) return;
+
+    QRect geo = screen->availableGeometry();
+    if (geo.width() <= 0 || geo.height() <= 0) {
+        geo = screen->geometry();
+    }
+    if (geo.width() > 0 && geo.height() > 0) {
+        win->setGeometry(geo);
+        if (!win->isMaximized()) {
+            win->showMaximized();
+        }
+    }
+}
+
 inline void showAppWindow(QMainWindow* win)
 {
     if (!win) return;
 #ifdef Q_OS_WASM
-    win->setWindowFlags(Qt::Window | Qt::FramelessWindowHint);
-    win->showMaximized();
+    // Show first with a valid non-zero default size so Qt's WebGL canvas initializes cleanly
+    // while #screen is transitioning from display:none, then expand once screen geometry is ready.
+    win->show();
+    QPointer<QMainWindow> safeWin(win);
+    if (QScreen* screen = QGuiApplication::primaryScreen()) {
+        QObject::connect(screen, &QScreen::geometryChanged, win, [safeWin](const QRect&) {
+            syncWindowToScreen(safeWin);
+        });
+        QObject::connect(screen, &QScreen::availableGeometryChanged, win, [safeWin](const QRect&) {
+            syncWindowToScreen(safeWin);
+        });
+    }
+    QTimer::singleShot(0, win, [safeWin]() {
+        syncWindowToScreen(safeWin);
+    });
 #else
     win->showMaximized();
 #endif
