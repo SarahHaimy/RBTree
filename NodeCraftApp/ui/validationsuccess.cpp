@@ -2,18 +2,47 @@
 
 #include "homepage.h"
 #include "leaderboard.h"
-#include "Gameplay.h"
+#include "gameplay.h"
 #include "ui_validationsuccess.h"
+#include "uistyle.h"
+
+#include <algorithm>
+#include <functional>
 
 ValidationSuccess::ValidationSuccess(GameSession* session, QWidget* parent)
     : QMainWindow(parent),
     ui(new Ui::ValidationSuccess),
-    currentSession(session)
+    currentSession(session),
+    currentNodeDiameter(44)
 {
     ui->setupUi(this);
-    setFixedSize(1200, 570);
+    setWindowTitle("NodeCraft — Puzzle Complete");
 
-    ui->centralwidget->installEventFilter(this);
+    ui->treeCanvas->installEventFilter(this);
+
+    ui->homeButton->setStyleSheet(UiStyle::navButtonStyle());
+    ui->leaderboardButton->setStyleSheet(UiStyle::navButtonStyle());
+    ui->currentScore->setStyleSheet(UiStyle::scoreHudStyle());
+    ui->treeCanvas->setStyleSheet(UiStyle::canvasFrameStyle());
+
+    ui->currentScore->setReadOnly(true);
+    ui->currentScore->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    ui->currentScore->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    ui->currentScore->setTextInteractionFlags(Qt::NoTextInteraction);
+    {
+        QTextOption opt = ui->currentScore->document()->defaultTextOption();
+        opt.setAlignment(Qt::AlignCenter);
+        ui->currentScore->document()->setDefaultTextOption(opt);
+    }
+
+    ui->plainTextEdit->setReadOnly(true);
+    ui->plainTextEdit->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    ui->plainTextEdit->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    ui->plainTextEdit->setTextInteractionFlags(Qt::NoTextInteraction);
+
+    ui->homeButton->setCursor(Qt::PointingHandCursor);
+    ui->leaderboardButton->setCursor(Qt::PointingHandCursor);
+    ui->nextButton->setCursor(Qt::PointingHandCursor);
 
     updateScoreUI();
     updateCongratulationsText();
@@ -31,15 +60,14 @@ ValidationSuccess::~ValidationSuccess()
 void ValidationSuccess::on_homeButton_clicked()
 {
     homepage* h = new homepage(currentSession);
-    h->show();
+    UiStyle::showAppWindow(h);
     close();
 }
 
 void ValidationSuccess::on_leaderboardButton_clicked()
 {
     Leaderboard* l = new Leaderboard();
-    l->show();
-
+    UiStyle::showAppWindow(l);
     close();
 }
 
@@ -51,7 +79,7 @@ void ValidationSuccess::on_nextButton_clicked()
     currentSession->startRandomPuzzle(d);
 
     Gameplay* g = new Gameplay(currentSession);
-    g->show();
+    UiStyle::showAppWindow(g);
     close();
 }
 
@@ -59,9 +87,11 @@ void ValidationSuccess::on_nextButton_clicked()
 
 void ValidationSuccess::updateScoreUI()
 {
+    if (!currentSession) return;
+
     ui->currentScore->setPlainText(
         "Current Score: " + QString::number(currentSession->getScore())
-        );
+    );
 }
 
 void ValidationSuccess::updateCongratulationsText()
@@ -80,11 +110,10 @@ void ValidationSuccess::updateCongratulationsText()
     }
 
     ui->plainTextEdit->setPlainText(
-        "Congratulations! You have completed this puzzle successfully. "
-        "Points won : +" + QString::number(points)
-        );
+        "Congratulations! You have completed this puzzle successfully.\n\n"
+        "Points won: +" + QString::number(points)
+    );
 }
-
 
 /* ---------------- Tree Rendering ---------------- */
 
@@ -107,51 +136,51 @@ void ValidationSuccess::renderTree()
     const RBTree<int>* tree = currentSession->getTree();
     Node<int>* root = tree->getRoot();
     Node<int>* nil  = tree->getNil();
-
     if (root == nil) return;
 
-    // Left half of screen, compact layout
-    int startX = width() / 4;
-    int startY = 120;
-    int offset = 120;
+    const int canvasW = ui->treeCanvas->width();
+    const int canvasH = ui->treeCanvas->height();
+    if (canvasW < 100 || canvasH < 100) return;
+
+    const int levels = std::max(1, UiStyle::computeTreeHeight(root, nil));
+    currentNodeDiameter = (levels >= 6) ? 38 : 46;
+
+    const int topPad = 36;
+    const int bottomPad = 36;
+    const int usableH = std::max(80, canvasH - topPad - bottomPad - currentNodeDiameter);
+    const int dy = (levels > 1) ? std::clamp(usableH / (levels - 1), 56, 100) : 0;
+    const int treeH = (levels - 1) * dy + currentNodeDiameter;
+    const int startY = topPad + std::max(0, (canvasH - topPad - bottomPad - treeH) / 2) + currentNodeDiameter / 2;
+    const int initOffset = std::clamp(canvasW / 4, 70, 200);
 
     std::function<void(Node<int>*, int, int, int)> dfs;
-    dfs = [&](Node<int>* node, int x, int y, int off)
+    dfs = [&](Node<int>* node, int cx, int cy, int off)
     {
         if (node == nil) return;
 
-        createNodeLabel(node->data, node->color, x, y);
+        const int margin = currentNodeDiameter / 2 + 14;
+        const int clampedX = std::clamp(cx, margin, canvasW - margin);
+        createNodeLabel(node->data, node->color, clampedX, cy);
 
-        int nextOffset = std::max(30, off / 2);
-
-        dfs(node->leftChild,  x - nextOffset, y + 55, nextOffset);
-        dfs(node->rightChild, x + nextOffset, y + 55, nextOffset);
+        const int nextOffset = std::max(36, off / 2);
+        dfs(node->leftChild,  clampedX - off, cy + dy, nextOffset);
+        dfs(node->rightChild, clampedX + off, cy + dy, nextOffset);
     };
 
-    dfs(root, startX, startY, offset);
-    ui->centralwidget->update();
+    dfs(root, canvasW / 2, startY, initOffset);
+    ui->treeCanvas->update();
 }
 
-void ValidationSuccess::createNodeLabel(int key, Color color, int x, int y)
+void ValidationSuccess::createNodeLabel(int key, Color color, int centerX, int centerY)
 {
-    QLabel* lbl = new QLabel(QString::number(key), ui->centralwidget);
+    const int radius = currentNodeDiameter / 2;
+    nodePositions[key] = QPoint(centerX, centerY);
 
+    QLabel* lbl = new QLabel(QString::number(key), ui->treeCanvas);
     lbl->setAlignment(Qt::AlignCenter);
-    lbl->setFixedSize(36, 36);
-    lbl->move(x, y);
-
-    nodePositions[key] = QPoint(x + 18, y + 18);
-
-    QString bg = (color == RED) ? "red" : "black";
-
-    lbl->setStyleSheet(
-        "QLabel {"
-        " border-radius: 18px;"
-        " color: white;"
-        " background-color: " + bg + ";"
-               " font-weight: bold;"
-               "}"
-        );
+    lbl->setFixedSize(currentNodeDiameter, currentNodeDiameter);
+    lbl->move(centerX - radius, centerY - radius);
+    lbl->setStyleSheet(UiStyle::nodeStyleSheet(color, false, currentNodeDiameter));
 
     lbl->show();
     nodeLabels.push_back(lbl);
@@ -161,42 +190,19 @@ void ValidationSuccess::createNodeLabel(int key, Color color, int x, int y)
 
 bool ValidationSuccess::eventFilter(QObject* obj, QEvent* event)
 {
-    if (obj == ui->centralwidget && event->type() == QEvent::Paint)
+    if (obj == ui->treeCanvas && event->type() == QEvent::Resize)
+    {
+        renderTree();
+        return false;
+    }
+
+    if (obj == ui->treeCanvas && event->type() == QEvent::Paint)
     {
         if (!currentSession || !currentSession->getTree())
             return false;
 
-        QPainter painter(ui->centralwidget);
-        painter.setPen(QPen(Qt::black, 2));
-
-        const RBTree<int>* tree = currentSession->getTree();
-        Node<int>* nil = tree->getNil();
-
-        std::function<void(Node<int>*)> drawEdges =
-            [&](Node<int>* node)
-        {
-            if (node == nil) return;
-            if (!nodePositions.contains(node->data)) return;
-
-            QPoint p = nodePositions[node->data];
-
-            if (node->leftChild != nil &&
-                nodePositions.contains(node->leftChild->data))
-            {
-                painter.drawLine(p, nodePositions[node->leftChild->data]);
-            }
-
-            if (node->rightChild != nil &&
-                nodePositions.contains(node->rightChild->data))
-            {
-                painter.drawLine(p, nodePositions[node->rightChild->data]);
-            }
-
-            drawEdges(node->leftChild);
-            drawEdges(node->rightChild);
-        };
-
-        drawEdges(tree->getRoot());
+        QPainter painter(ui->treeCanvas);
+        UiStyle::paintTreeEdges(painter, currentSession->getTree(), nodePositions, -1, currentNodeDiameter / 2);
     }
 
     return QMainWindow::eventFilter(obj, event);

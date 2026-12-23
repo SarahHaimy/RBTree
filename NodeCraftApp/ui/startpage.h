@@ -18,6 +18,9 @@ public:
     explicit startPage(QWidget *parent = nullptr, Leaderboard* lb = nullptr);
     ~startPage();
 
+protected:
+    bool eventFilter(QObject* obj, QEvent* event) override;
+
 private slots:
     void on_StartButton_clicked();
 

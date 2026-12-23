@@ -21,6 +21,7 @@ qt_add_executable(NodeCraftApp
     core/src/corruptionapplier.cpp
     core/src/puzzlebank.cpp
     core/src/treebuilder.cpp
+    ui/uistyle.h
     ui/gamechoice.h ui/gamechoice.cpp ui/gamechoice.ui
     ui/gameplay.h ui/gameplay.cpp ui/gameplay.ui
     ui/homepage.h ui/homepage.cpp ui/homepage.ui
@@ -30,7 +31,20 @@ qt_add_executable(NodeCraftApp
     ui/validationsuccess.h ui/validationsuccess.cpp ui/validationsuccess.ui
 )
 
+set_source_files_properties(img/green-removebg-preview.png PROPERTIES QT_RESOURCE_ALIAS "easy.png")
+set_source_files_properties(img/yellow-removebg-preview.png PROPERTIES QT_RESOURCE_ALIAS "medium.png")
+set_source_files_properties(img/red-removebg-preview.png PROPERTIES QT_RESOURCE_ALIAS "hard.png")
+
+qt_add_resources(NodeCraftApp "app_images"
+    PREFIX "/images"
+    FILES
+        img/green-removebg-preview.png
+        img/yellow-removebg-preview.png
+        img/red-removebg-preview.png
+)
+
 target_include_directories(NodeCraftApp PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}
     core/include
     core/src
     ui

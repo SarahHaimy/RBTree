@@ -5,6 +5,7 @@
 #include <QLabel>
 #include <QVector>
 #include <QMap>
+#include <QPoint>
 #include <QPainter>
 
 #include "GameSession.h"
@@ -22,7 +23,7 @@ public:
     ~ValidationFailed();
 
 protected:
-    bool eventFilter(QObject* obj, QEvent* event);
+    bool eventFilter(QObject* obj, QEvent* event) override;
 
 private slots:
     void on_homeButton_clicked();
@@ -36,12 +37,13 @@ private:
     // Tree rendering
     QVector<QLabel*> nodeLabels;
     QMap<int, QPoint> nodePositions;
+    int currentNodeDiameter;
 
     void updateScoreUI();
     void updateCongratulationsText();
     void renderAttemptTree();
     void clearTreeUI();
-    void createNodeLabel(int key, Color color, int x, int y);
+    void createNodeLabel(int key, Color color, int centerX, int centerY);
 };
 
 #endif // VALIDATIONFAILED_H

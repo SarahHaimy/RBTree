@@ -1,19 +1,21 @@
-#include <QGuiApplication>
-#include <QQmlApplicationEngine>
-#include <QQmlContext>
-#include "GameSession.h"
-#include "backend/Backend.h"
 #include <QApplication>
+#include <QFont>
+#include "GameSession.h"
 #include "ui/startpage.h"
-
+#include "ui/uistyle.h"
 
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
+    a.setStyle("Fusion");
+
+    QFont baseFont;
+    baseFont.setStyleHint(QFont::SansSerif);
+    baseFont.setPixelSize(14);
+    a.setFont(baseFont);
 
     startPage w;
-
-    w.show();
+    UiStyle::showAppWindow(&w);
 
     return a.exec();
 }

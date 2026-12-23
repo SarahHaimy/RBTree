@@ -1,5 +1,7 @@
 #include "startpage.h"
 #include "ui_startpage.h"
+#include "uistyle.h"
+#include <QKeyEvent>
 #include <QMessageBox>
 
 startPage::startPage(QWidget *parent, Leaderboard* lb)
@@ -8,11 +10,32 @@ startPage::startPage(QWidget *parent, Leaderboard* lb)
     , leaderboard(lb)
 {
     ui->setupUi(this);
+    setWindowTitle("NodeCraft");
+
+    ui->nameText->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    ui->nameText->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    ui->nameText->setTabChangesFocus(true);
+    ui->nameText->installEventFilter(this);
+    ui->nameText->setFocus();
+
+    ui->StartButton->setCursor(Qt::PointingHandCursor);
 }
 
 startPage::~startPage()
 {
     delete ui;
+}
+
+bool startPage::eventFilter(QObject* obj, QEvent* event)
+{
+    if (obj == ui->nameText && event->type() == QEvent::KeyPress) {
+        auto* keyEvent = static_cast<QKeyEvent*>(event);
+        if (keyEvent->key() == Qt::Key_Return || keyEvent->key() == Qt::Key_Enter) {
+            on_StartButton_clicked();
+            return true;
+        }
+    }
+    return QMainWindow::eventFilter(obj, event);
 }
 
 void startPage::on_StartButton_clicked()
@@ -39,8 +62,7 @@ void startPage::on_StartButton_clicked()
     session->setPlayer(newPlayer);
 
     homepage* home = new homepage(session);
-    home->show();
-
+    UiStyle::showAppWindow(home);
 
     this->close();  // close startpage
 }

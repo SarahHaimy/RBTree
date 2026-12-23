@@ -4,6 +4,7 @@
 #include <QLabel>
 #include <QVector>
 #include <QMap>
+#include <QPoint>
 #include <QEvent>
 #include <QPainter>
 
@@ -36,10 +37,11 @@ private:
 
     QVector<QLabel*> nodeLabels;
     QMap<int, QPoint> nodePositions;
+    int currentNodeDiameter;
 
     void updateScoreUI();
     void updateCongratulationsText();
     void renderTree();
     void clearTreeUI();
-    void createNodeLabel(int key, Color color, int x, int y);
+    void createNodeLabel(int key, Color color, int centerX, int centerY);
 };

@@ -4,6 +4,8 @@
 #include <QMainWindow>
 #include <QLabel>
 #include <QVector>
+#include <QMap>
+#include <QPoint>
 #include <QPainter>
 #include "GameSession.h"
 
@@ -37,16 +39,17 @@ private:
     GameSession* currentSession;
     QMap<int, QPoint> nodePositions;
 
-
     // -------- Tree UI --------
     QVector<QLabel*> nodeLabels;   // dynamically created labels
     int selectedKey;               // currently selected node key
+    int currentNodeDiameter;
 
     void renderHardMode();
     void renderHardModeTree();
     void renderTree();
     void clearTreeUI();
-    void createNodeLabel(int key, Color color, int x, int y);
+    void createNodeLabel(int key, Color color, int centerX, int centerY);
+    void refreshSelectionStyles();
 
     void updateScoreUI();
 
