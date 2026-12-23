@@ -58,9 +58,13 @@ jobs:
       - name: Package static web files
         run: |
           mkdir -p dist
+          BUILD_VER="${GITHUB_SHA:0:8}"
           cp build-wasm/NodeCraftApp.html dist/index.html
           sed -i 's/<title>[^<]*<\/title>/<title>NodeCraft<\/title>/' dist/index.html
+          sed -i "s/NodeCraftApp\.js/NodeCraftApp.js?v=${BUILD_VER}/g; s/qtloader\.js/qtloader.js?v=${BUILD_VER}/g" dist/index.html
+          sed -i "s/qt: {/locateFile: (path, dir) => (dir || '') + path + '?v=${BUILD_VER}', qt: {/" dist/index.html
           cp build-wasm/NodeCraftApp.js build-wasm/NodeCraftApp.wasm build-wasm/qtloader.js dist/
+          if [ -f build-wasm/qtlogo.svg ]; then cp build-wasm/qtlogo.svg dist/; fi
           tar -czf nodecraft-wasm.tar.gz -C dist .
 
       - name: Upload bundle

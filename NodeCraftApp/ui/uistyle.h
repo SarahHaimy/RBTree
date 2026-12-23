@@ -40,12 +40,16 @@ inline void syncWindowToScreen(QMainWindow* win)
     }
 }
 
-inline void showAppWindow(QMainWindow* win)
+inline void showAppWindow(QMainWindow* win, bool deleteOnClose = true)
 {
     if (!win) return;
+    if (deleteOnClose) {
+        win->setAttribute(Qt::WA_DeleteOnClose, true);
+    }
 #ifdef Q_OS_WASM
     // Show first with a valid non-zero default size so Qt's WebGL canvas initializes cleanly
     // while #screen is transitioning from display:none, then expand once screen geometry is ready.
+    win->setWindowFlags(Qt::Window | Qt::FramelessWindowHint);
     win->show();
     QPointer<QMainWindow> safeWin(win);
     if (QScreen* screen = QGuiApplication::primaryScreen()) {

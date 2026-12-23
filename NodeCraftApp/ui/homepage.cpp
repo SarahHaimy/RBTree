@@ -82,7 +82,7 @@ void homepage::easyClicked(bool)
 
     Gameplay* gWindow = new Gameplay(currentSession);
     UiStyle::showAppWindow(gWindow);
-    this->hide();
+    this->close();
 }
 
 void homepage::mediumClicked(bool)
@@ -97,7 +97,7 @@ void homepage::mediumClicked(bool)
 
     Gameplay* gWindow = new Gameplay(currentSession);
     UiStyle::showAppWindow(gWindow);
-    this->hide();
+    this->close();
 }
 
 void homepage::hardClicked(bool)
@@ -112,5 +112,5 @@ void homepage::hardClicked(bool)
 
     Gameplay* gWindow = new Gameplay(currentSession);
     UiStyle::showAppWindow(gWindow);
-    this->hide();
+    this->close();
 }

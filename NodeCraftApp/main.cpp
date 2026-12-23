@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
     a.setFont(baseFont);
 
     startPage w;
-    UiStyle::showAppWindow(&w);
+    UiStyle::showAppWindow(&w, false);
 
     return a.exec();
 }
